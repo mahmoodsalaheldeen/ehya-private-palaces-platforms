@@ -1,0 +1,122 @@
+/* Approved native marks. Header partner wrappers contain white/green variants. */
+.site-header .platform-identity { border: 0; background: transparent; max-width: 260px; cursor: default; }
+.site-header .platform-identity #current-platform-small { display: block; color: inherit; font-size: 14px; }
+.platform-label-mobile { display: none; }
+#hero-counter { white-space: nowrap; flex-shrink: 0; }
+.site-header .header-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 0 0 auto;
+  min-width: 0;
+}
+.header-brand-group > .brand { width: 145px; flex: 0 0 145px; }
+.header-brand-group > .brand img { width: 100%; height: 61px; object-fit: contain; }
+.header-partners {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-inline-start: 20px;
+  border-inline-start: 1px solid rgba(15, 64, 50, .22);
+}
+.header-partners .partner-logo { display: grid; place-items: center; flex: 0 0 auto; }
+.header-partners .partner-logo > img { display: block; max-width: none; object-fit: contain; }
+.header-partners .partner-ehya > img { width: 50px; height: 35px; }
+.header-partners .partner-alrakha > img { width: 75px; height: 30px; }
+.header-partners .brand-variant-white { display: none !important; }
+.header-partners .brand-variant-green { display: block !important; }
+body.at-cover .header-partners,
+body[data-page="design"] .header-partners,
+body[data-page="summary"] .header-partners { border-color: rgba(242, 238, 216, .3); }
+body.at-cover .header-partners .brand-variant-white,
+body[data-page="design"] .header-partners .brand-variant-white,
+body[data-page="summary"] .header-partners .brand-variant-white { display: block !important; }
+body.at-cover .header-partners .brand-variant-green,
+body[data-page="design"] .header-partners .brand-variant-green,
+body[data-page="summary"] .header-partners .brand-variant-green { display: none !important; }
+
+/* Each footer block has the same frame; image sizes balance the actual ink mass. */
+.site-footer .footer-brands {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 160px));
+  justify-content: center;
+  align-items: center;
+  gap: 38px;
+  grid-column: 1 / -1;
+  width: min(100%, 650px);
+  margin-inline: auto;
+  padding-block: 16px 25px;
+}
+.footer-brands > * {
+  display: grid;
+  place-items: center;
+  width: auto;
+  min-width: 0;
+  min-height: 76px;
+}
+.footer-brands .brand,
+.footer-brands .footer-palaces { width: auto; }
+.footer-brands .brand img,
+.footer-brands .footer-palaces img,
+.footer-brands img.footer-palaces {
+  width: 136px;
+  height: 58px;
+  object-fit: contain;
+}
+.footer-brands .partner-ehya > img,
+.footer-brands img.partner-ehya { width: 76px; height: 52px; object-fit: contain; }
+.footer-brands .partner-alrakha > img,
+.footer-brands img.partner-alrakha { width: 98px; height: 39px; object-fit: contain; }
+.footer-brands .brand-variant-green { display: none !important; }
+.footer-brands .brand-variant-white { display: block !important; }
+
+@media (max-width: 1150px) {
+  .site-header .header-links { display: none; }
+  .site-header .header-brand-group { margin-inline-end: auto; }
+}
+@media (max-width: 760px) {
+  .site-header .platform-identity { display: none; }
+  .platform-label-desktop { display: none; }
+  .platform-label-mobile { display: inline; }
+  .site-header { padding-inline: 14px; gap: 10px; }
+  .site-header .header-brand-group { gap: 10px; }
+  .header-brand-group > .brand { width: 88px; flex-basis: 88px; }
+  .header-brand-group > .brand img { width: 88px; height: 42px; }
+  .header-partners { gap: 8px; padding-inline-start: 10px; }
+  .header-partners .partner-ehya > img { width: 45px; height: 31px; }
+  .header-partners .partner-alrakha > img { width: 55px; height: 22px; }
+  .site-header .platform-trigger {
+    flex: 0 0 auto;
+    min-width: 72px;
+    max-width: 95px;
+    min-height: 44px;
+    padding: 8px 9px;
+    gap: 6px;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  .site-header .platform-trigger small,
+  .site-header #current-platform-small,
+  .site-header .platform-trigger > span:last-child[aria-hidden="true"] { display: none; }
+  .site-header .platform-trigger .grid-icon { font-size: 20px; }
+  .site-footer .footer-brands { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding-block: 10px 20px; }
+  .footer-brands > * { min-height: 67px; }
+  .footer-brands .brand img,
+  .footer-brands .footer-palaces img,
+  .footer-brands img.footer-palaces { width: 109px; height: 50px; max-width: 100%; }
+  .footer-brands .partner-ehya > img,
+  .footer-brands img.partner-ehya { width: 67px; height: 46px; max-width: 100%; }
+  .footer-brands .partner-alrakha > img,
+  .footer-brands img.partner-alrakha { width: 88px; height: 35px; max-width: 100%; }
+}
+@media (max-width: 360px) {
+  .site-header { padding-inline: 10px; gap: 8px; }
+  .site-header .header-brand-group { gap: 8px; }
+  .header-brand-group > .brand { width: 80px; flex-basis: 80px; }
+  .header-brand-group > .brand img { width: 80px; height: 38px; }
+  .header-partners { gap: 7px; padding-inline-start: 8px; }
+  .header-partners .partner-ehya > img { width: 41px; height: 28px; }
+  .header-partners .partner-alrakha > img { width: 50px; height: 20px; }
+  .site-header .platform-trigger { min-width: 68px; max-width: 76px; padding-inline: 7px; }
+}
+@media print { .site-header { display: none !important; } }

@@ -1,0 +1,113 @@
+{
+  "source": "C:\\Users\\h_amm\\Downloads\\250519_Villa-Handbook_East-Coast-ARABIC.pdf",
+  "sourceSha256": "23806b14cc7a557e28eee0bec024c19c06ab6e3465e1e9bf4e81a306c726a85d",
+  "noImageGeneration": true,
+  "noRedrawnIllustrations": true,
+  "assets": [
+    {
+      "file": "assets/coastal-story/coastal-house.png",
+      "pdfPage": 4,
+      "nativeImage": "Im4.png",
+      "method": "Native image extraction; WebP conversion only where required",
+      "width": 1154,
+      "height": 1197,
+      "bytes": 94082
+    },
+    {
+      "file": "assets/coastal-story/villa-memory.webp",
+      "pdfPage": 5,
+      "nativeImage": "Im4.jp2",
+      "method": "Native image extraction; WebP conversion only where required",
+      "width": 1637,
+      "height": 1079,
+      "bytes": 440400
+    },
+    {
+      "file": "assets/coastal-story/villa-continuity.webp",
+      "pdfPage": 6,
+      "nativeImage": "Im4.jp2",
+      "method": "Native image extraction; WebP conversion only where required",
+      "width": 1637,
+      "height": 1079,
+      "bytes": 357454
+    },
+    {
+      "file": "assets/coastal-story/villa-today.webp",
+      "pdfPage": 7,
+      "nativeImage": "Im4.jp2",
+      "method": "Native image extraction; WebP conversion only where required",
+      "width": 1637,
+      "height": 1079,
+      "bytes": 300904
+    },
+    {
+      "file": "assets/coastal-story/carved-door.png",
+      "pdfPage": 9,
+      "nativeImage": "Im13.png",
+      "method": "Native image extraction; WebP conversion only where required",
+      "width": 770,
+      "height": 450,
+      "bytes": 148080
+    },
+    {
+      "file": "assets/coastal-story/wooden-mashrabiya.webp",
+      "pdfPage": 9,
+      "cropFromTopLeft": [
+        264,
+        192,
+        475,
+        278
+      ],
+      "method": "High-resolution crop rendered directly from original PDF; no redraw or geometry changes",
+      "renderScale": 7,
+      "width": 1477,
+      "height": 602,
+      "bytes": 247770
+    },
+    {
+      "file": "assets/coastal-story/pattern-flower.webp",
+      "pdfPage": 13,
+      "cropFromTopLeft": [
+        425,
+        113,
+        546,
+        236
+      ],
+      "method": "High-resolution crop rendered directly from original PDF; no redraw or geometry changes",
+      "renderScale": 8,
+      "width": 968,
+      "height": 984,
+      "bytes": 68316
+    },
+    {
+      "file": "assets/coastal-story/pattern-geometry.webp",
+      "pdfPage": 13,
+      "cropFromTopLeft": [
+        425,
+        253,
+        546,
+        368
+      ],
+      "method": "High-resolution crop rendered directly from original PDF; no redraw or geometry changes",
+      "renderScale": 8,
+      "width": 968,
+      "height": 920,
+      "bytes": 73610
+    },
+    {
+      "file": "assets/coastal-story/pattern-leaf.webp",
+      "pdfPage": 13,
+      "cropFromTopLeft": [
+        425,
+        389,
+        546,
+        506
+      ],
+      "method": "High-resolution crop rendered directly from original PDF; no redraw or geometry changes",
+      "renderScale": 8,
+      "width": 968,
+      "height": 936,
+      "bytes": 113772
+    }
+  ]
+}

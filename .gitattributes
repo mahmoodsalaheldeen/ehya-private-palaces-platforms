@@ -1,0 +1,3 @@
+dist/** -text
+src/assets/** -text
+src/original-assets/** -text

@@ -1,0 +1,75 @@
+{
+  "method": "Preserve existing native artwork. EHYA has 13 original vector paths; Alrakha is a lossless pixel crop of the original approved transparent PNG. No tracing, redraw, upscaling or AI.",
+  "assets": [
+    {
+      "file": "assets/brand/ehya-green.svg",
+      "source": "C:\\Users\\h_amm\\OneDrive\\سطح المكتب\\EHYA PROJECTS - مشاريع إحياء العقارية\\MARENA GATE\\Chat GPT Files\\tmp\\marina-design-comparison\\ehya-logo-green.svg",
+      "sourceSha256": "616dab4385a29331b6f7b74ccf3a6e943db15853d7a04d134de9a203962ccb3c",
+      "outputSha256": "b2c0d3e2f0e8a0ea9d7da576ea30a4c56d59724610ea7b444f635413fecb3235",
+      "sourceAuthority": "EHYA brand identity guide; see analysis/ehya-design-system-reference.json. Existing exact native vector extraction.",
+      "format": "native-vector-svg",
+      "paths": 13,
+      "viewBox": "264.5805 379.5911 468.0442 320.8166",
+      "nativePathGeometryUnchanged": true
+    },
+    {
+      "file": "assets/brand/alrakha-green.png",
+      "source": "original-assets/assets/logos-green.png",
+      "sourceSha256": "2df8f7f52ba75856f9900cf8cb8b33a898adc22ff59a05e40fcdce8348f6285e",
+      "outputSha256": "8b83a78fd44e1b90f4cdb0aeb5f3de2105615eba1bb95575b43b861ab5ef97af",
+      "sourceAuthority": "The approved three-brand source lockup also used in the original project material. Its source is raster, honestly retained as PNG.",
+      "format": "lossless-source-png-crop",
+      "sourceBoundsPx": [
+        672,
+        105,
+        1262,
+        341
+      ],
+      "width": 590,
+      "height": 236,
+      "pixelBytesUnchanged": true,
+      "resampled": false
+    },
+    {
+      "file": "assets/brand/ehya-white.svg",
+      "source": "C:\\Users\\h_amm\\OneDrive\\سطح المكتب\\EHYA PROJECTS - مشاريع إحياء العقارية\\MARENA GATE\\Chat GPT Files\\tmp\\marina-design-comparison\\ehya-logo-white.svg",
+      "sourceSha256": "28c35e0d1199be84f65a583c0eafb4273caa631f6489a32d263934718304e3bf",
+      "outputSha256": "af8475e798408f7cf7de6ee15dc605c61262765d5c1035466fe65a1db4689411",
+      "sourceAuthority": "EHYA brand identity guide; see analysis/ehya-design-system-reference.json. Existing exact native vector extraction.",
+      "format": "native-vector-svg",
+      "paths": 13,
+      "viewBox": "264.5805 379.5911 468.0442 320.8166",
+      "nativePathGeometryUnchanged": true
+    },
+    {
+      "file": "assets/brand/alrakha-white.png",
+      "source": "original-assets/assets/handbook/logos-white.png",
+      "sourceSha256": "86587e8ccfed18567e9d606d3bd09a19b5cbaef15a5f3040d1a8b4b93f6f7870",
+      "outputSha256": "3290835bf6e0c5e24f2b0d46099dcfacb77d9c141d5ab4bf530c5aa102db8f16",
+      "sourceAuthority": "The approved three-brand source lockup also used in the original project material. Its source is raster, honestly retained as PNG.",
+      "format": "lossless-source-png-crop",
+      "sourceBoundsPx": [
+        672,
+        105,
+        1262,
+        341
+      ],
+      "width": 590,
+      "height": 236,
+      "pixelBytesUnchanged": true,
+      "resampled": false
+    }
+  ],
+  "opticalBalance": {
+    "sharedFooterBlockHeightPx": 76,
+    "privatePalacesImageBoxHeightPx": 58,
+    "ehyaImageHeightPx": 52,
+    "alrakhaImageHeightPx": 39,
+    "referenceAlphaAreaAt52Px": {
+      "ehya": 820,
+      "privatePalaces": 823,
+      "alrakha": 1520
+    },
+    "aspectRatiosPreserved": true
+  }
+}

@@ -1,0 +1,11 @@
+/* Scoped map details; no changes to the host site's general layout. */
+.pp-electricity-layer .pp-electric-room path{fill:#627d6e;stroke:#fff;vector-effect:non-scaling-stroke;stroke-width:.8px}
+.pp-electricity-layer .pp-electric-room text,.pp-scene-electricity-label{user-select:none;pointer-events:none;font-variant-numeric:tabular-nums;letter-spacing:0}
+.planning-scene-v16 .scene-service-symbol[data-electric-code] polygon{fill:#627d6e;stroke:#f9fbf8}
+.planning-scene-v16 .scene-service-symbol[data-electric-code] path{stroke:#f4f8f2;opacity:.45}
+.pp-electricity-info{margin-top:1rem;padding:.9rem 1rem;border:1px solid #d9e3da;border-right:3px solid #a7864d;border-radius:5px;background:#f4f7f2;color:#284e40;line-height:1.8}
+.pp-electricity-info .electricity-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.95rem}
+.pp-electricity-info .electricity-heading>span{display:inline-block;padding:.1rem .5rem;border:1px solid #c8d7cc;border-radius:3px;background:#e7eee7;color:#285240;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pp-electricity-info p{margin:.45rem 0;font-size:.9rem;line-height:1.85}
+.pp-electricity-info small{display:block;color:#687a6c;font-size:.8rem;line-height:1.8}
+@media(max-width:600px){.pp-electricity-info{padding:.8rem}.pp-electricity-info .electricity-heading{flex-wrap:wrap;gap:.45rem}.pp-electricity-info small{font-size:.82rem}}

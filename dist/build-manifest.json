@@ -1,0 +1,2260 @@
+{
+  "schemaVersion": 1,
+  "basePath": "/ehya-private-palaces-platforms/",
+  "buildKind": "hosted-v4",
+  "entry": "index.html",
+  "platforms": [
+    {
+      "id": "sales",
+      "slug": "sales",
+      "label": "مستشارو المبيعات",
+      "file": "sales/index.html",
+      "url": "/ehya-private-palaces-platforms/sales/",
+      "bytes": 24444,
+      "sha256": "a464b2510da9ec011c17cb110225d602a8cf1ce5bd9b91cdf7e09ca6af913568"
+    },
+    {
+      "id": "public",
+      "slug": "public",
+      "label": "الموقع العام",
+      "file": "public/index.html",
+      "url": "/ehya-private-palaces-platforms/public/",
+      "bytes": 24414,
+      "sha256": "d52320cac46d2e4aa944154845bf05bae80d2dbb651efbff14772452e05af4e7"
+    },
+    {
+      "id": "petroleum",
+      "slug": "kfupm",
+      "label": "جامعة الملك فهد للبترول والمعادن",
+      "file": "kfupm/index.html",
+      "url": "/ehya-private-palaces-platforms/kfupm/",
+      "bytes": 24568,
+      "sha256": "fc1fb78d527d27ddc31580ec5d1e70b42cf371e9d74ce7a787909a512c3eb227"
+    },
+    {
+      "id": "imam",
+      "slug": "iau",
+      "label": "جامعة الإمام عبدالرحمن بن فيصل",
+      "file": "iau/index.html",
+      "url": "/ehya-private-palaces-platforms/iau/",
+      "bytes": 24542,
+      "sha256": "80a7f3258d68f19618d643a7e9b8f2854cc9d01d954aa471a390990826b7f905"
+    }
+  ],
+  "applicationIndex": {
+    "id": "sales",
+    "slug": "sales",
+    "label": "مستشارو المبيعات",
+    "file": "sales/index.html",
+    "url": "/ehya-private-palaces-platforms/sales/",
+    "bytes": 24444,
+    "sha256": "a464b2510da9ec011c17cb110225d602a8cf1ce5bd9b91cdf7e09ca6af913568"
+  },
+  "index": {
+    "file": "index.html",
+    "bytes": 4841,
+    "sha256": "4652f3a7c3689fd7ab512465cbf3718ce21f55952aa851c6312fe392031640d9"
+  },
+  "bootstrap": {
+    "file": "v4-161b9cb3732967fdd428.js",
+    "url": "/ehya-private-palaces-platforms/v4-161b9cb3732967fdd428.js",
+    "kind": "bootstrap",
+    "mimeType": "text/javascript",
+    "bytes": 4350931,
+    "sha256": "161b9cb3732967fdd428ef6a208fa03c6c5de64a11956081e9d7a052a56ca949",
+    "sourcePaths": []
+  },
+  "importMap": {
+    "imports": {
+      "pp/app.js": "/ehya-private-palaces-platforms/v4-98697048d7e191197e99.mjs",
+      "pp/royal-icons.js": "/ehya-private-palaces-platforms/v4-b7fb2e5ccda3c88c0795.mjs",
+      "pp/summary-book.js": "/ehya-private-palaces-platforms/v4-958adf3a64c59874d167.mjs",
+      "pp/modules/handbook-catalog.mjs": "/ehya-private-palaces-platforms/v4-c309775b822d05bbbaf4.mjs",
+      "pp/map-details.js": "/ehya-private-palaces-platforms/v4-910f1bc7f1143bd53027.mjs",
+      "pp/modules/clipper-v11.mjs": "/ehya-private-palaces-platforms/v4-907fcaff4d60bb26668d.mjs",
+      "pp/coastal-v4.js": "/ehya-private-palaces-platforms/v4-864e20344ee5d52575a9.mjs",
+      "pp/v4-experience.js": "/ehya-private-palaces-platforms/v4-f2c157b9d33d72b7e306.mjs",
+      "pp/design-film.js": "/ehya-private-palaces-platforms/v4-5dd7a8bcaf2d7cfa8aff.mjs",
+      "pp/policy.js": "/ehya-private-palaces-platforms/v4-d99e6163ca019dda3363.mjs",
+      "pp/demo-request.js": "/ehya-private-palaces-platforms/v4-fd85d2d10e450f639f24.mjs",
+      "pp/planner-adapter.js": "/ehya-private-palaces-platforms/v4-5ec1fbe5386b0492f2ee.mjs",
+      "pp/modules/land-planner-v11.mjs": "/ehya-private-palaces-platforms/v4-9709f80d7a70b948ef76.mjs",
+      "pp/modules/parcel-concept-v8.mjs": "/ehya-private-palaces-platforms/v4-b0842a15919c6afc2b14.mjs",
+      "pp/modules/geometry-v7.mjs": "/ehya-private-palaces-platforms/v4-8604bdc66616325697b6.mjs",
+      "pp/modules/land-planner-v12.mjs": "/ehya-private-palaces-platforms/v4-15b2d836ba583e9e4840.mjs",
+      "pp/modules/land-planner-v13.mjs": "/ehya-private-palaces-platforms/v4-5d463a7aca93ab2b1a3d.mjs",
+      "pp/modules/land-planner-v16.mjs": "/ehya-private-palaces-platforms/v4-8084d5b0abc2cf368329.mjs",
+      "pp/modules/land-planner-v15.mjs": "/ehya-private-palaces-platforms/v4-eb07c031f544fdb92e22.mjs",
+      "pp/modules/land-units-v15.mjs": "/ehya-private-palaces-platforms/v4-176124bc10952fe6b666.mjs",
+      "pp/modules/land-planner-v18.mjs": "/ehya-private-palaces-platforms/v4-2e72adf6d05e9498e99f.mjs",
+      "pp/modules/planning-scene-v16.mjs": "/ehya-private-palaces-platforms/v4-a0417ea26d3deeabea15.mjs",
+      "pp/modules/palace-icons-v9.mjs": "/ehya-private-palaces-platforms/v4-82eaa289b789ba89c404.mjs",
+      "pp/quantity-calculator.js": "/ehya-private-palaces-platforms/v4-a0495fc369f816397516.mjs"
+    }
+  },
+  "moduleCount": 24,
+  "modules": [
+    {
+      "specifier": "pp/app.js",
+      "file": "v4-98697048d7e191197e99.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-98697048d7e191197e99.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 46719,
+      "sha256": "98697048d7e191197e990e3adce9cfb4ace530749aa979aefea8f81936d77b58",
+      "sourcePaths": [
+        "app.js"
+      ],
+      "source": "app.js",
+      "sourceSha256": "e883a8c82d61dd48b82416ea023998b9a9be9bc0cddeb45ffc8c242382494224"
+    },
+    {
+      "specifier": "pp/coastal-v4.js",
+      "file": "v4-864e20344ee5d52575a9.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-864e20344ee5d52575a9.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 17577,
+      "sha256": "864e20344ee5d52575a991dd9fa1c74bd2e39b26a8f26d6f77e298a45db4f960",
+      "sourcePaths": [
+        "coastal-v4.js"
+      ],
+      "source": "coastal-v4.js",
+      "sourceSha256": "864e20344ee5d52575a991dd9fa1c74bd2e39b26a8f26d6f77e298a45db4f960"
+    },
+    {
+      "specifier": "pp/demo-request.js",
+      "file": "v4-fd85d2d10e450f639f24.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-fd85d2d10e450f639f24.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 4109,
+      "sha256": "fd85d2d10e450f639f24540876bcfcdbb972e596fbd01d71ee167c1c07b15a6d",
+      "sourcePaths": [
+        "demo-request.js"
+      ],
+      "source": "demo-request.js",
+      "sourceSha256": "fd85d2d10e450f639f24540876bcfcdbb972e596fbd01d71ee167c1c07b15a6d"
+    },
+    {
+      "specifier": "pp/design-film.js",
+      "file": "v4-5dd7a8bcaf2d7cfa8aff.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-5dd7a8bcaf2d7cfa8aff.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 4546,
+      "sha256": "5dd7a8bcaf2d7cfa8aff9e930fff722690fea465c1efcdbcc0d4f25558b68ddf",
+      "sourcePaths": [
+        "design-film.js"
+      ],
+      "source": "design-film.js",
+      "sourceSha256": "7e59ac273b669e149f7adf6cccb04a4ae9712232f2621c31d5af54fe6cb31e9c"
+    },
+    {
+      "specifier": "pp/map-details.js",
+      "file": "v4-910f1bc7f1143bd53027.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-910f1bc7f1143bd53027.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 120918,
+      "sha256": "910f1bc7f1143bd53027e6ef85a5d786078585cb24fd8e6f7340cf0655378fc0",
+      "sourcePaths": [
+        "map-details.js"
+      ],
+      "source": "map-details.js",
+      "sourceSha256": "a462f078855d76e02e1c398d6451fd1f369711f2165e975ba4130de68ae6a2b5"
+    },
+    {
+      "specifier": "pp/modules/clipper-v11.mjs",
+      "file": "v4-907fcaff4d60bb26668d.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-907fcaff4d60bb26668d.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 211504,
+      "sha256": "907fcaff4d60bb26668d668b58142cfb10608bb3727999340c23f65d38c7efb6",
+      "sourcePaths": [
+        "modules/clipper-v11.mjs"
+      ],
+      "source": "modules/clipper-v11.mjs",
+      "sourceSha256": "907fcaff4d60bb26668d668b58142cfb10608bb3727999340c23f65d38c7efb6"
+    },
+    {
+      "specifier": "pp/modules/geometry-v7.mjs",
+      "file": "v4-8604bdc66616325697b6.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-8604bdc66616325697b6.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 20811,
+      "sha256": "8604bdc66616325697b6278bc3890a230ad22f99bed610f02d9d8ecb8b4082ae",
+      "sourcePaths": [
+        "modules/geometry-v7.mjs"
+      ],
+      "source": "modules/geometry-v7.mjs",
+      "sourceSha256": "8604bdc66616325697b6278bc3890a230ad22f99bed610f02d9d8ecb8b4082ae"
+    },
+    {
+      "specifier": "pp/modules/handbook-catalog.mjs",
+      "file": "v4-c309775b822d05bbbaf4.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-c309775b822d05bbbaf4.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 58092,
+      "sha256": "c309775b822d05bbbaf4166a9f109c0a68da863d920eec1d756726bb6df3deb5",
+      "sourcePaths": [
+        "modules/handbook-catalog.mjs"
+      ],
+      "source": "modules/handbook-catalog.mjs",
+      "sourceSha256": "c309775b822d05bbbaf4166a9f109c0a68da863d920eec1d756726bb6df3deb5"
+    },
+    {
+      "specifier": "pp/modules/land-planner-v11.mjs",
+      "file": "v4-9709f80d7a70b948ef76.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-9709f80d7a70b948ef76.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 15983,
+      "sha256": "9709f80d7a70b948ef76fb39e6e723d01a9493043cd0aea5f7431832ee3241a9",
+      "sourcePaths": [
+        "modules/land-planner-v11.mjs"
+      ],
+      "source": "modules/land-planner-v11.mjs",
+      "sourceSha256": "6871fa1b6b120dfccf5b604f87f0bdcebd8796d9d2a481e175a01cf54f1978b0"
+    },
+    {
+      "specifier": "pp/modules/land-planner-v12.mjs",
+      "file": "v4-15b2d836ba583e9e4840.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-15b2d836ba583e9e4840.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 16875,
+      "sha256": "15b2d836ba583e9e484064d85be6eb51a0d6654a0d87da6ae1dde2e6c4a9a53b",
+      "sourcePaths": [
+        "modules/land-planner-v12.mjs"
+      ],
+      "source": "modules/land-planner-v12.mjs",
+      "sourceSha256": "58c1da5abe707d10229ce513159b55f5ae750afa46ed76733391a231c2a4cd1d"
+    },
+    {
+      "specifier": "pp/modules/land-planner-v13.mjs",
+      "file": "v4-5d463a7aca93ab2b1a3d.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-5d463a7aca93ab2b1a3d.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 10313,
+      "sha256": "5d463a7aca93ab2b1a3d8b06f908cbcb2600ea498b701c9fa00b3ce2f1814d60",
+      "sourcePaths": [
+        "modules/land-planner-v13.mjs"
+      ],
+      "source": "modules/land-planner-v13.mjs",
+      "sourceSha256": "2ae81aceeb53c65c5528cbdb2d9602721b674de7af8f5f2b29a60e5ec3a41e5a"
+    },
+    {
+      "specifier": "pp/modules/land-planner-v15.mjs",
+      "file": "v4-eb07c031f544fdb92e22.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-eb07c031f544fdb92e22.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 37637,
+      "sha256": "eb07c031f544fdb92e224a9c76c7982eee2cfec5d42ebe1fec9055b2d0e4121d",
+      "sourcePaths": [
+        "modules/land-planner-v15.mjs"
+      ],
+      "source": "modules/land-planner-v15.mjs",
+      "sourceSha256": "691477c65c5b1eb0ec5d491b8a162a032bf8db4164ab6e4d4e89b95f73ffcd6a"
+    },
+    {
+      "specifier": "pp/modules/land-planner-v16.mjs",
+      "file": "v4-8084d5b0abc2cf368329.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-8084d5b0abc2cf368329.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 6195,
+      "sha256": "8084d5b0abc2cf368329949823ddeb418212ccb74adab3d31643880e42651315",
+      "sourcePaths": [
+        "modules/land-planner-v16.mjs"
+      ],
+      "source": "modules/land-planner-v16.mjs",
+      "sourceSha256": "dced96250ed9b93164a58669331af50a37a449bba475d9a8f6dc97beb783756d"
+    },
+    {
+      "specifier": "pp/modules/land-planner-v18.mjs",
+      "file": "v4-2e72adf6d05e9498e99f.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-2e72adf6d05e9498e99f.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 6488,
+      "sha256": "2e72adf6d05e9498e99fe3cb7dc1b85dc205f3404c31405ff3a37c1f64c265be",
+      "sourcePaths": [
+        "modules/land-planner-v18.mjs"
+      ],
+      "source": "modules/land-planner-v18.mjs",
+      "sourceSha256": "6bca3371acba7d8c1d020ecc86115327b1c2c017cd75339d0b2f59465b55e73d"
+    },
+    {
+      "specifier": "pp/modules/land-units-v15.mjs",
+      "file": "v4-176124bc10952fe6b666.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-176124bc10952fe6b666.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 7519,
+      "sha256": "176124bc10952fe6b6668c1996e4a562ec0eacce9b0e9a1496655ba3021a6774",
+      "sourcePaths": [
+        "modules/land-units-v15.mjs"
+      ],
+      "source": "modules/land-units-v15.mjs",
+      "sourceSha256": "42b21618879580ac468447a6a78f7e6ed02b79b785a8daeda4eb30f1ca263e25"
+    },
+    {
+      "specifier": "pp/modules/palace-icons-v9.mjs",
+      "file": "v4-82eaa289b789ba89c404.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-82eaa289b789ba89c404.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 4278,
+      "sha256": "82eaa289b789ba89c4040aebecf4068d0e9a2f988108ce45556dd4de6c9ef903",
+      "sourcePaths": [
+        "modules/palace-icons-v9.mjs"
+      ],
+      "source": "modules/palace-icons-v9.mjs",
+      "sourceSha256": "82eaa289b789ba89c4040aebecf4068d0e9a2f988108ce45556dd4de6c9ef903"
+    },
+    {
+      "specifier": "pp/modules/parcel-concept-v8.mjs",
+      "file": "v4-b0842a15919c6afc2b14.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-b0842a15919c6afc2b14.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 16292,
+      "sha256": "b0842a15919c6afc2b1494cfaf3d723a532d648b3c8714669166480662063136",
+      "sourcePaths": [
+        "modules/parcel-concept-v8.mjs"
+      ],
+      "source": "modules/parcel-concept-v8.mjs",
+      "sourceSha256": "96ced303c42b35e619b6efd2a0805740b506525ffe7d64e92bc6c5269ad7f9d7"
+    },
+    {
+      "specifier": "pp/modules/planning-scene-v16.mjs",
+      "file": "v4-a0417ea26d3deeabea15.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-a0417ea26d3deeabea15.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 23021,
+      "sha256": "a0417ea26d3deeabea1542bf92cf7e33fbb86d8199606d58b2f7ded3ca45d44f",
+      "sourcePaths": [
+        "modules/planning-scene-v16.mjs"
+      ],
+      "source": "modules/planning-scene-v16.mjs",
+      "sourceSha256": "c431973dc23401276fe822d7c3ebc1ceb15b82616a9dd36ea24f532d7f3901d0"
+    },
+    {
+      "specifier": "pp/planner-adapter.js",
+      "file": "v4-5ec1fbe5386b0492f2ee.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-5ec1fbe5386b0492f2ee.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 15033,
+      "sha256": "5ec1fbe5386b0492f2ee53dd7e249fe33bfaf667f5e8df2d86ce4000ab1f94f8",
+      "sourcePaths": [
+        "planner-adapter.js"
+      ],
+      "source": "planner-adapter.js",
+      "sourceSha256": "63203f89e61c849df08944771717f633e07ef7b1fff6cb2860c967642237173f"
+    },
+    {
+      "specifier": "pp/policy.js",
+      "file": "v4-d99e6163ca019dda3363.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-d99e6163ca019dda3363.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 7832,
+      "sha256": "d99e6163ca019dda3363264288f51272779a993bb7da248c1267c9542fd0c467",
+      "sourcePaths": [
+        "policy.js"
+      ],
+      "source": "policy.js",
+      "sourceSha256": "d99e6163ca019dda3363264288f51272779a993bb7da248c1267c9542fd0c467"
+    },
+    {
+      "specifier": "pp/quantity-calculator.js",
+      "file": "v4-a0495fc369f816397516.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-a0495fc369f816397516.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 15278,
+      "sha256": "a0495fc369f816397516b692a0a6e5b518f1f24113dc93f43f2f42f3c155a027",
+      "sourcePaths": [
+        "quantity-calculator.js"
+      ],
+      "source": "quantity-calculator.js",
+      "sourceSha256": "a0495fc369f816397516b692a0a6e5b518f1f24113dc93f43f2f42f3c155a027"
+    },
+    {
+      "specifier": "pp/royal-icons.js",
+      "file": "v4-b7fb2e5ccda3c88c0795.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-b7fb2e5ccda3c88c0795.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 668,
+      "sha256": "b7fb2e5ccda3c88c0795558aa04fefa2c482f2b00e94194d1871481e0e603363",
+      "sourcePaths": [
+        "royal-icons.js"
+      ],
+      "source": "royal-icons.js",
+      "sourceSha256": "b7fb2e5ccda3c88c0795558aa04fefa2c482f2b00e94194d1871481e0e603363"
+    },
+    {
+      "specifier": "pp/summary-book.js",
+      "file": "v4-958adf3a64c59874d167.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-958adf3a64c59874d167.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 24445,
+      "sha256": "958adf3a64c59874d1672177b4ef1dcf6ebb3d9f1a7ada5b8e3816387ce218a4",
+      "sourcePaths": [
+        "summary-book.js"
+      ],
+      "source": "summary-book.js",
+      "sourceSha256": "701743eccd9c4f7d39f8e1ea62e464587d93811e409da79d35c535ec3903d680"
+    },
+    {
+      "specifier": "pp/v4-experience.js",
+      "file": "v4-f2c157b9d33d72b7e306.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-f2c157b9d33d72b7e306.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 9223,
+      "sha256": "f2c157b9d33d72b7e30686c0dda5251ffd2cb5ab845bbfc1404c98500f13d929",
+      "sourcePaths": [
+        "v4-experience.js"
+      ],
+      "source": "v4-experience.js",
+      "sourceSha256": "5f5f3bf3222f9b0407b3b5ca47d35d0eeae0383a39dc670e04b29b3004b7f72f"
+    }
+  ],
+  "assetPayloadCount": 93,
+  "assetAliasCount": 145,
+  "assets": {
+    "assets/brand/alrakha-green.png": "/ehya-private-palaces-platforms/v4-8b83a78fd44e1b90f4cd.png",
+    "assets/brand/alrakha-white.png": "/ehya-private-palaces-platforms/v4-3290835bf6e0c5e24f2b.png",
+    "assets/brand/ehya-green.svg": "/ehya-private-palaces-platforms/v4-b2c0d3e2f0e8a0ea9d7d.svg",
+    "assets/brand/ehya-white.svg": "/ehya-private-palaces-platforms/v4-af8475e798408f7cf7de.svg",
+    "assets/coastal-story/carved-door.png": "/ehya-private-palaces-platforms/v4-6552d38576279a142699.png",
+    "assets/coastal-story/coastal-house.png": "/ehya-private-palaces-platforms/v4-1af579e565d893d26fbb.png",
+    "assets/coastal-story/pattern-flower.webp": "/ehya-private-palaces-platforms/v4-0cb45c3c21f905c5b3eb.webp",
+    "assets/coastal-story/pattern-geometry.webp": "/ehya-private-palaces-platforms/v4-e8ed4ab6bde0af9ed548.webp",
+    "assets/coastal-story/pattern-leaf.webp": "/ehya-private-palaces-platforms/v4-5ec7ca90289bd15912e2.webp",
+    "assets/coastal-story/villa-continuity.webp": "/ehya-private-palaces-platforms/v4-89f052f03d3f59c2a9a2.webp",
+    "assets/coastal-story/villa-memory.webp": "/ehya-private-palaces-platforms/v4-18303efe58b090ddb333.webp",
+    "assets/coastal-story/villa-today.webp": "/ehya-private-palaces-platforms/v4-c30893de751a9361834b.webp",
+    "assets/coastal-story/wooden-mashrabiya.webp": "/ehya-private-palaces-platforms/v4-e1a08b639bc9e0791347.webp",
+    "assets/handbook/marina-specifications-interactive.pdf": "/ehya-private-palaces-platforms/v4-49b9f63b8c089e232f66.pdf",
+    "assets/ibm-plex-arabic-bold.woff2": "/ehya-private-palaces-platforms/v4-be162f2b624ebbf3bb1c.woff2",
+    "assets/ibm-plex-arabic-light.woff2": "/ehya-private-palaces-platforms/v4-e5fab2e4cf6faf4bacdf.woff2",
+    "assets/ibm-plex-arabic-regular.woff2": "/ehya-private-palaces-platforms/v4-28ba334c76f79bb533ad.woff2",
+    "assets/ibm-plex-arabic-semibold.woff2": "/ehya-private-palaces-platforms/v4-7360078602291c2ed451.woff2",
+    "assets/masterplan-neutral-v13.svg": "/ehya-private-palaces-platforms/v4-dbb311a09f6f977caa4e.svg",
+    "assets/photography-v3/candidates/aman-tokyo-lounge-to-private-dining-jpg.jpg": "/ehya-private-palaces-platforms/v4-fcceb894d4725e56e8df.jpg",
+    "assets/photography-v3/candidates/bentley-batur-full-extra-000.jpg": "/ehya-private-palaces-platforms/v4-f00a9e751934dc6bd2db.jpg",
+    "assets/photography-v3/candidates/core-new-york-009.jpg": "/ehya-private-palaces-platforms/v4-d49e0e16f31328b08248.jpg",
+    "assets/photography-v3/candidates/dolce-living-match-extra-000.jpg": "/ehya-private-palaces-platforms/v4-0c7b746e3fa20efe0b9c.jpg",
+    "assets/photography-v3/candidates/elie-etoile-025.jpg": "/ehya-private-palaces-platforms/v4-e80b8c8eb5fb43204fcb.jpg",
+    "assets/photography-v3/candidates/nbd-private-062.jpg": "/ehya-private-palaces-platforms/v4-4a1421e91e771ecf176d.jpg",
+    "assets/photography-v3/candidates/oliver-heathrow-014.jpg": "/ehya-private-palaces-platforms/v4-45518e4d192200e0fde2.jpg",
+    "assets/photography-v3/candidates/riyad-private-032.jpg": "/ehya-private-palaces-platforms/v4-f5f250cb1f2571cce0bd.jpg",
+    "assets/photography-v3/catalog.json": "/ehya-private-palaces-platforms/v4-60c4272178c6574b0245.json",
+    "assets/photography-v3/pdf-fallback/identity-056-03.jpg": "/ehya-private-palaces-platforms/v4-78033664fd37f16130f0.jpg",
+    "assets/photography-v3/pdf-fallback/identity-061-02.jpg": "/ehya-private-palaces-platforms/v4-fed225490fb0f2d2f8f8.jpg",
+    "assets/photography-v3/pdf-fallback/identity-067-03.jpg": "/ehya-private-palaces-platforms/v4-0361b828c0c46c22cd48.jpg",
+    "assets/photography-v3/pdf-fallback/identity-069-03.jpg": "/ehya-private-palaces-platforms/v4-0789a0ea144f49917c05.jpg",
+    "assets/photography-v3/pdf-fallback/identity-076-02.jpg": "/ehya-private-palaces-platforms/v4-5fb921d7cb61caa05b1b.jpg",
+    "assets/photography-v3/pdf-fallback/identity-085-01.jpg": "/ehya-private-palaces-platforms/v4-6693a39a6c9e773c683c.jpg",
+    "assets/photography-v3/pdf-fallback/world-037-03.jpg": "/ehya-private-palaces-platforms/v4-dff4d3b4576e543a1d27.jpg",
+    "assets/photography-v3/upgrades-coastal/darglobal-dining-esmeralda.jpg": "/ehya-private-palaces-platforms/v4-d448d41904cec78ff7ca.jpg",
+    "assets/photography-v3/upgrades-coastal/retal-bath-native.jpg": "/ehya-private-palaces-platforms/v4-b1b977272a38f0b2eb93.jpg",
+    "assets/photography-v3/upgrades-service/fab-banner.jpg": "/ehya-private-palaces-platforms/v4-79515e6739c0bbd6b6be.jpg",
+    "assets/photography-v3/upgrades-service/jp-uk.jpg": "/ehya-private-palaces-platforms/v4-631ee9d11d29c6dc1e4f.jpg",
+    "assets/photography-v3/upgrades-service/julius-detail.jpg": "/ehya-private-palaces-platforms/v4-5f59bbbdddff8dd6c386.jpg",
+    "assets/photography-v4/aman-new-york-window-edited.webp": "/ehya-private-palaces-platforms/v4-d27d662347a029e0895f.webp",
+    "assets/photography/family-atelier.jpg": "/ehya-private-palaces-platforms/v4-03faeebfcdebd990b8cc.jpg",
+    "assets/photography/family-table.jpg": "/ehya-private-palaces-platforms/v4-beb49b0462db20af4e59.jpg",
+    "assets/plan-A-site.webp": "/ehya-private-palaces-platforms/v4-1fe52678b07f027151d7.webp",
+    "assets/plan-B-first.webp": "/ehya-private-palaces-platforms/v4-264c54ac29dd86596f46.webp",
+    "assets/plan-B-ground.webp": "/ehya-private-palaces-platforms/v4-a0241e18fc24535edea3.webp",
+    "assets/plan-B-second.webp": "/ehya-private-palaces-platforms/v4-4d78a7c5d85f2e89926a.webp",
+    "assets/plan-B-site.webp": "/ehya-private-palaces-platforms/v4-46aca15a986d3941dc90.webp",
+    "assets/plan-C-first.webp": "/ehya-private-palaces-platforms/v4-b30a92c14eaf579287f1.webp",
+    "assets/plan-C-ground.webp": "/ehya-private-palaces-platforms/v4-8cab45358cac07ea348b.webp",
+    "assets/plan-C-second.webp": "/ehya-private-palaces-platforms/v4-9c014cce729e235f66b3.webp",
+    "assets/plan-C-site.webp": "/ehya-private-palaces-platforms/v4-cc9592ef7fe95b3b2190.webp",
+    "assets/plan-D-first.webp": "/ehya-private-palaces-platforms/v4-5d6a5807ab5cf87f3a71.webp",
+    "assets/plan-D-ground.webp": "/ehya-private-palaces-platforms/v4-4a9a8e89a774df85f5f7.webp",
+    "assets/plan-D-second.webp": "/ehya-private-palaces-platforms/v4-fd0f8f3b51aeabaa7cf1.webp",
+    "assets/plan-D-site.webp": "/ehya-private-palaces-platforms/v4-6bbc94e492122fe1f980.webp",
+    "assets/plans-ab-verified/a-first.webp": "/ehya-private-palaces-platforms/v4-bad8f8f56ef8f60e39f8.webp",
+    "assets/plans-ab-verified/a-ground.webp": "/ehya-private-palaces-platforms/v4-6287f210db4a34902512.webp",
+    "assets/plans-ab-verified/a-roof.webp": "/ehya-private-palaces-platforms/v4-8f9fc11ef64f35de033f.webp",
+    "assets/plans-ab-verified/b-first.webp": "/ehya-private-palaces-platforms/v4-3badd394e5cd983926bd.webp",
+    "assets/plans-ab-verified/b-ground.webp": "/ehya-private-palaces-platforms/v4-fbe684f463518f3f6736.webp",
+    "assets/plans-ab-verified/b-roof.webp": "/ehya-private-palaces-platforms/v4-342468711ecbc84c0de6.webp",
+    "assets/plans-c-monochrome-v14/c-first.png": "/ehya-private-palaces-platforms/v4-c2fafa7a5a8732811745.png",
+    "assets/plans-c-monochrome-v14/c-ground.png": "/ehya-private-palaces-platforms/v4-3356ad43456eab4ee0fa.png",
+    "assets/plans-c-monochrome-v14/c-roof.png": "/ehya-private-palaces-platforms/v4-a0c6df10d7ade47301f8.png",
+    "assets/plans-new-v15/na-first-registered.svg": "/ehya-private-palaces-platforms/v4-d805f628a9269a5d3830.svg",
+    "assets/plans-new-v15/na-first.png": "/ehya-private-palaces-platforms/v4-e804e02db1d5535347bd.png",
+    "assets/plans-new-v15/na-ground-registered.svg": "/ehya-private-palaces-platforms/v4-7fa6cfdc4394f8de22ee.svg",
+    "assets/plans-new-v15/na-ground.png": "/ehya-private-palaces-platforms/v4-e5d141a253e474598460.png",
+    "assets/plans-new-v15/na-roof-registered.svg": "/ehya-private-palaces-platforms/v4-f077053b64b1be1a51e4.svg",
+    "assets/plans-new-v15/na-roof.png": "/ehya-private-palaces-platforms/v4-fd5d82b0caa91fb7f15d.png",
+    "assets/plans-new-v15/na-site-registered.svg": "/ehya-private-palaces-platforms/v4-d92e9192896e289b7b41.svg",
+    "assets/plans-new-v15/na-site.png": "/ehya-private-palaces-platforms/v4-b189ef5d520a1775e71b.png",
+    "assets/plans-new-v15/nb-first-registered.svg": "/ehya-private-palaces-platforms/v4-9e31c4788624049bc02c.svg",
+    "assets/plans-new-v15/nb-first.png": "/ehya-private-palaces-platforms/v4-9a09e7e26228a88127ed.png",
+    "assets/plans-new-v15/nb-ground-registered.svg": "/ehya-private-palaces-platforms/v4-096661054a8d44808111.svg",
+    "assets/plans-new-v15/nb-ground.png": "/ehya-private-palaces-platforms/v4-a250eddb663f0a6fff1b.png",
+    "assets/plans-new-v15/nb-roof-registered.svg": "/ehya-private-palaces-platforms/v4-7297a15e5bfdfb12c0df.svg",
+    "assets/plans-new-v15/nb-roof.png": "/ehya-private-palaces-platforms/v4-bd2d91cbe66f46f088c1.png",
+    "assets/plans-new-v15/nb-site-registered.svg": "/ehya-private-palaces-platforms/v4-ba4245764c4bc19cb83a.svg",
+    "assets/plans-new-v15/nb-site.png": "/ehya-private-palaces-platforms/v4-ca5ccbb29dbd78b1265d.png",
+    "assets/plans-new-v15/nc-first-registered.svg": "/ehya-private-palaces-platforms/v4-6b281ebe80b602f2d0cc.svg",
+    "assets/plans-new-v15/nc-first.png": "/ehya-private-palaces-platforms/v4-9046818e36a96f068616.png",
+    "assets/plans-new-v15/nc-ground-registered.svg": "/ehya-private-palaces-platforms/v4-28494dc79a283cb0f3ec.svg",
+    "assets/plans-new-v15/nc-ground.png": "/ehya-private-palaces-platforms/v4-4bcfe79329d7927716c1.png",
+    "assets/plans-new-v15/nc-roof-registered.svg": "/ehya-private-palaces-platforms/v4-0ead9a3c066c1eafc902.svg",
+    "assets/plans-new-v15/nc-roof.png": "/ehya-private-palaces-platforms/v4-7505e0b756062fe41095.png",
+    "assets/plans-new-v15/nc-site-registered.svg": "/ehya-private-palaces-platforms/v4-8982eb4d703ed6030e07.svg",
+    "assets/plans-new-v15/nc-site.png": "/ehya-private-palaces-platforms/v4-866b75e3013005692e89.png",
+    "assets/private-palaces-logo-green.svg": "/ehya-private-palaces-platforms/v4-c2c501ab8d5f18235226.svg",
+    "assets/private-palaces-logo-white.svg": "/ehya-private-palaces-platforms/v4-3b039997e94fa857ef0c.svg",
+    "assets/survey-brochure.pdf": "/ehya-private-palaces-platforms/v4-f8f83957693bd3980203.pdf",
+    "original-assets/assets/handbook/marina-specifications-interactive.pdf": "/ehya-private-palaces-platforms/v4-49b9f63b8c089e232f66.pdf",
+    "original-assets/assets/ibm-plex-arabic-bold.woff2": "/ehya-private-palaces-platforms/v4-be162f2b624ebbf3bb1c.woff2",
+    "original-assets/assets/ibm-plex-arabic-light.woff2": "/ehya-private-palaces-platforms/v4-e5fab2e4cf6faf4bacdf.woff2",
+    "original-assets/assets/ibm-plex-arabic-regular.woff2": "/ehya-private-palaces-platforms/v4-28ba334c76f79bb533ad.woff2",
+    "original-assets/assets/ibm-plex-arabic-semibold.woff2": "/ehya-private-palaces-platforms/v4-7360078602291c2ed451.woff2",
+    "original-assets/assets/masterplan-neutral-v13.svg": "/ehya-private-palaces-platforms/v4-dbb311a09f6f977caa4e.svg",
+    "original-assets/assets/plan-A-site.webp": "/ehya-private-palaces-platforms/v4-1fe52678b07f027151d7.webp",
+    "original-assets/assets/plan-B-first.webp": "/ehya-private-palaces-platforms/v4-264c54ac29dd86596f46.webp",
+    "original-assets/assets/plan-B-ground.webp": "/ehya-private-palaces-platforms/v4-a0241e18fc24535edea3.webp",
+    "original-assets/assets/plan-B-second.webp": "/ehya-private-palaces-platforms/v4-4d78a7c5d85f2e89926a.webp",
+    "original-assets/assets/plan-B-site.webp": "/ehya-private-palaces-platforms/v4-46aca15a986d3941dc90.webp",
+    "original-assets/assets/plan-C-first.webp": "/ehya-private-palaces-platforms/v4-b30a92c14eaf579287f1.webp",
+    "original-assets/assets/plan-C-ground.webp": "/ehya-private-palaces-platforms/v4-8cab45358cac07ea348b.webp",
+    "original-assets/assets/plan-C-second.webp": "/ehya-private-palaces-platforms/v4-9c014cce729e235f66b3.webp",
+    "original-assets/assets/plan-C-site.webp": "/ehya-private-palaces-platforms/v4-cc9592ef7fe95b3b2190.webp",
+    "original-assets/assets/plan-D-first.webp": "/ehya-private-palaces-platforms/v4-5d6a5807ab5cf87f3a71.webp",
+    "original-assets/assets/plan-D-ground.webp": "/ehya-private-palaces-platforms/v4-4a9a8e89a774df85f5f7.webp",
+    "original-assets/assets/plan-D-second.webp": "/ehya-private-palaces-platforms/v4-fd0f8f3b51aeabaa7cf1.webp",
+    "original-assets/assets/plan-D-site.webp": "/ehya-private-palaces-platforms/v4-6bbc94e492122fe1f980.webp",
+    "original-assets/assets/plans-ab-verified/a-first.webp": "/ehya-private-palaces-platforms/v4-bad8f8f56ef8f60e39f8.webp",
+    "original-assets/assets/plans-ab-verified/a-ground.webp": "/ehya-private-palaces-platforms/v4-6287f210db4a34902512.webp",
+    "original-assets/assets/plans-ab-verified/a-roof.webp": "/ehya-private-palaces-platforms/v4-8f9fc11ef64f35de033f.webp",
+    "original-assets/assets/plans-ab-verified/b-first.webp": "/ehya-private-palaces-platforms/v4-3badd394e5cd983926bd.webp",
+    "original-assets/assets/plans-ab-verified/b-ground.webp": "/ehya-private-palaces-platforms/v4-fbe684f463518f3f6736.webp",
+    "original-assets/assets/plans-ab-verified/b-roof.webp": "/ehya-private-palaces-platforms/v4-342468711ecbc84c0de6.webp",
+    "original-assets/assets/plans-c-monochrome-v14/c-first.png": "/ehya-private-palaces-platforms/v4-c2fafa7a5a8732811745.png",
+    "original-assets/assets/plans-c-monochrome-v14/c-ground.png": "/ehya-private-palaces-platforms/v4-3356ad43456eab4ee0fa.png",
+    "original-assets/assets/plans-c-monochrome-v14/c-roof.png": "/ehya-private-palaces-platforms/v4-a0c6df10d7ade47301f8.png",
+    "original-assets/assets/plans-new-v15/na-first-registered.svg": "/ehya-private-palaces-platforms/v4-d805f628a9269a5d3830.svg",
+    "original-assets/assets/plans-new-v15/na-first.png": "/ehya-private-palaces-platforms/v4-e804e02db1d5535347bd.png",
+    "original-assets/assets/plans-new-v15/na-ground-registered.svg": "/ehya-private-palaces-platforms/v4-7fa6cfdc4394f8de22ee.svg",
+    "original-assets/assets/plans-new-v15/na-ground.png": "/ehya-private-palaces-platforms/v4-e5d141a253e474598460.png",
+    "original-assets/assets/plans-new-v15/na-roof-registered.svg": "/ehya-private-palaces-platforms/v4-f077053b64b1be1a51e4.svg",
+    "original-assets/assets/plans-new-v15/na-roof.png": "/ehya-private-palaces-platforms/v4-fd5d82b0caa91fb7f15d.png",
+    "original-assets/assets/plans-new-v15/na-site-registered.svg": "/ehya-private-palaces-platforms/v4-d92e9192896e289b7b41.svg",
+    "original-assets/assets/plans-new-v15/na-site.png": "/ehya-private-palaces-platforms/v4-b189ef5d520a1775e71b.png",
+    "original-assets/assets/plans-new-v15/nb-first-registered.svg": "/ehya-private-palaces-platforms/v4-9e31c4788624049bc02c.svg",
+    "original-assets/assets/plans-new-v15/nb-first.png": "/ehya-private-palaces-platforms/v4-9a09e7e26228a88127ed.png",
+    "original-assets/assets/plans-new-v15/nb-ground-registered.svg": "/ehya-private-palaces-platforms/v4-096661054a8d44808111.svg",
+    "original-assets/assets/plans-new-v15/nb-ground.png": "/ehya-private-palaces-platforms/v4-a250eddb663f0a6fff1b.png",
+    "original-assets/assets/plans-new-v15/nb-roof-registered.svg": "/ehya-private-palaces-platforms/v4-7297a15e5bfdfb12c0df.svg",
+    "original-assets/assets/plans-new-v15/nb-roof.png": "/ehya-private-palaces-platforms/v4-bd2d91cbe66f46f088c1.png",
+    "original-assets/assets/plans-new-v15/nb-site-registered.svg": "/ehya-private-palaces-platforms/v4-ba4245764c4bc19cb83a.svg",
+    "original-assets/assets/plans-new-v15/nb-site.png": "/ehya-private-palaces-platforms/v4-ca5ccbb29dbd78b1265d.png",
+    "original-assets/assets/plans-new-v15/nc-first-registered.svg": "/ehya-private-palaces-platforms/v4-6b281ebe80b602f2d0cc.svg",
+    "original-assets/assets/plans-new-v15/nc-first.png": "/ehya-private-palaces-platforms/v4-9046818e36a96f068616.png",
+    "original-assets/assets/plans-new-v15/nc-ground-registered.svg": "/ehya-private-palaces-platforms/v4-28494dc79a283cb0f3ec.svg",
+    "original-assets/assets/plans-new-v15/nc-ground.png": "/ehya-private-palaces-platforms/v4-4bcfe79329d7927716c1.png",
+    "original-assets/assets/plans-new-v15/nc-roof-registered.svg": "/ehya-private-palaces-platforms/v4-0ead9a3c066c1eafc902.svg",
+    "original-assets/assets/plans-new-v15/nc-roof.png": "/ehya-private-palaces-platforms/v4-7505e0b756062fe41095.png",
+    "original-assets/assets/plans-new-v15/nc-site-registered.svg": "/ehya-private-palaces-platforms/v4-8982eb4d703ed6030e07.svg",
+    "original-assets/assets/plans-new-v15/nc-site.png": "/ehya-private-palaces-platforms/v4-866b75e3013005692e89.png",
+    "original-assets/assets/survey-brochure.pdf": "/ehya-private-palaces-platforms/v4-f8f83957693bd3980203.pdf"
+  },
+  "stylesheets": [
+    {
+      "file": "v4-f0466798585159b58a9c.css",
+      "url": "/ehya-private-palaces-platforms/v4-f0466798585159b58a9c.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 40235,
+      "sha256": "f0466798585159b58a9c99a426b03a4fb0918e1268f8fe61bcb2c4c2099e45ba",
+      "sourcePaths": [
+        "style.css"
+      ],
+      "source": "style.css"
+    },
+    {
+      "file": "v4-9dccb6b40d52e6ad999d.css",
+      "url": "/ehya-private-palaces-platforms/v4-9dccb6b40d52e6ad999d.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 27112,
+      "sha256": "9dccb6b40d52e6ad999d0679a198f4d3474699162ae3402aa71cb64667cce430",
+      "sourcePaths": [
+        "v2-experience.css"
+      ],
+      "source": "v2-experience.css"
+    },
+    {
+      "file": "v4-a18a045c4c64ea2a5abe.css",
+      "url": "/ehya-private-palaces-platforms/v4-a18a045c4c64ea2a5abe.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 1429,
+      "sha256": "a18a045c4c64ea2a5abe1aee68ca6a0696de860c874d765b12a73226472a1345",
+      "sourcePaths": [
+        "map-details.css"
+      ],
+      "source": "map-details.css"
+    },
+    {
+      "file": "v4-03abdc9cfb3025b7cd49.css",
+      "url": "/ehya-private-palaces-platforms/v4-03abdc9cfb3025b7cd49.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 13090,
+      "sha256": "03abdc9cfb3025b7cd499ea2d61466fdfbdf77d91a25550677773f429ce90f54",
+      "sourcePaths": [
+        "coastal-v4.css"
+      ],
+      "source": "coastal-v4.css"
+    },
+    {
+      "file": "v4-78070c8ef1a21eb83e1c.css",
+      "url": "/ehya-private-palaces-platforms/v4-78070c8ef1a21eb83e1c.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 21380,
+      "sha256": "78070c8ef1a21eb83e1ce29e203babb98787238e4e3259c7937308f640612108",
+      "sourcePaths": [
+        "v3-experience.css"
+      ],
+      "source": "v3-experience.css"
+    },
+    {
+      "file": "v4-15eb0c4cf9527becfc64.css",
+      "url": "/ehya-private-palaces-platforms/v4-15eb0c4cf9527becfc64.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 22567,
+      "sha256": "15eb0c4cf9527becfc645a2fcadc97c4350750af5be03aec8ec10e346c7d8fde",
+      "sourcePaths": [
+        "summary-book.css"
+      ],
+      "source": "summary-book.css"
+    },
+    {
+      "file": "v4-512e183fbf6e77f13bcf.css",
+      "url": "/ehya-private-palaces-platforms/v4-512e183fbf6e77f13bcf.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 13431,
+      "sha256": "512e183fbf6e77f13bcf5ef257a7edc87c654eae4902f76c730f474925551b52",
+      "sourcePaths": [
+        "v4-experience.css"
+      ],
+      "source": "v4-experience.css"
+    },
+    {
+      "file": "v4-78c51cccc630ef00ba1b.css",
+      "url": "/ehya-private-palaces-platforms/v4-78c51cccc630ef00ba1b.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 5316,
+      "sha256": "78c51cccc630ef00ba1b404cd721edb3dab9b50e658136c3fb31fccd0c8b314a",
+      "sourcePaths": [
+        "partner-branding.css"
+      ],
+      "source": "partner-branding.css"
+    },
+    {
+      "file": "v4-3ffa4413cad780a06a6a.css",
+      "url": "/ehya-private-palaces-platforms/v4-3ffa4413cad780a06a6a.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 4596,
+      "sha256": "3ffa4413cad780a06a6a14e15b6651110c5ddb999eaecb355d0b13a2f7348809",
+      "sourcePaths": [
+        "v4-summary.css"
+      ],
+      "source": "v4-summary.css"
+    }
+  ],
+  "guide": {
+    "file": "v4-e447c175e80ad620d341.html",
+    "url": "/ehya-private-palaces-platforms/v4-e447c175e80ad620d341.html",
+    "kind": "guide",
+    "mimeType": "text/html",
+    "bytes": 2371174,
+    "sha256": "e447c175e80ad620d341237b2fc6bd08c518487366ec387953866e30c9930882",
+    "sourcePaths": [
+      "guide.html"
+    ],
+    "source": "guide.html",
+    "sourceSha256": "e447c175e80ad620d341237b2fc6bd08c518487366ec387953866e30c9930882",
+    "preservedBytes": true,
+    "loading": "lazy"
+  },
+  "photoCount": 21,
+  "heroPhotoCount": 4,
+  "designFilmSceneCount": 11,
+  "editedNewYorkImage": {
+    "source": "assets/photography-v4/aman-new-york-window-edited.webp",
+    "url": "/ehya-private-palaces-platforms/v4-d27d662347a029e0895f.webp",
+    "sha256": "d27d662347a029e0895f4606e901ae961e8349c3ed18da0c35b254fe3e12b91a"
+  },
+  "resources": [
+    {
+      "file": "v4-0361b828c0c46c22cd48.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-0361b828c0c46c22cd48.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 74294,
+      "sha256": "0361b828c0c46c22cd488a1cb259e0b30ce4d9826f2a189cba9ed42ca8305a9d",
+      "sourcePaths": [
+        "assets/photography-v3/pdf-fallback/identity-067-03.jpg"
+      ]
+    },
+    {
+      "file": "v4-03abdc9cfb3025b7cd49.css",
+      "url": "/ehya-private-palaces-platforms/v4-03abdc9cfb3025b7cd49.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 13090,
+      "sha256": "03abdc9cfb3025b7cd499ea2d61466fdfbdf77d91a25550677773f429ce90f54",
+      "sourcePaths": [
+        "coastal-v4.css"
+      ]
+    },
+    {
+      "file": "v4-03faeebfcdebd990b8cc.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-03faeebfcdebd990b8cc.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 433572,
+      "sha256": "03faeebfcdebd990b8cc800c6e11842a9f7ff26df271f0e156177165f2682fe3",
+      "sourcePaths": [
+        "assets/photography/family-atelier.jpg"
+      ]
+    },
+    {
+      "file": "v4-0789a0ea144f49917c05.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-0789a0ea144f49917c05.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 44187,
+      "sha256": "0789a0ea144f49917c054e8cb3ddcb6ea4be984596be55b227132969b10fa37d",
+      "sourcePaths": [
+        "assets/photography-v3/pdf-fallback/identity-069-03.jpg"
+      ]
+    },
+    {
+      "file": "v4-096661054a8d44808111.svg",
+      "url": "/ehya-private-palaces-platforms/v4-096661054a8d44808111.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 64485,
+      "sha256": "096661054a8d448081113e14c50b37d44ec1b3d21cdd587f5ef078640f879024",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nb-ground-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-0c7b746e3fa20efe0b9c.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-0c7b746e3fa20efe0b9c.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 378024,
+      "sha256": "0c7b746e3fa20efe0b9c441ee43b96307a101fed8ea69641071976030a309cf3",
+      "sourcePaths": [
+        "assets/photography-v3/candidates/dolce-living-match-extra-000.jpg"
+      ]
+    },
+    {
+      "file": "v4-0cb45c3c21f905c5b3eb.webp",
+      "url": "/ehya-private-palaces-platforms/v4-0cb45c3c21f905c5b3eb.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 68316,
+      "sha256": "0cb45c3c21f905c5b3eb514a752679c3f243a21633f236cf34dadfc66f7117cf",
+      "sourcePaths": [
+        "assets/coastal-story/pattern-flower.webp"
+      ]
+    },
+    {
+      "file": "v4-0ead9a3c066c1eafc902.svg",
+      "url": "/ehya-private-palaces-platforms/v4-0ead9a3c066c1eafc902.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 40312,
+      "sha256": "0ead9a3c066c1eafc9025a416af3695a5f4d27ea77260deed732e762b6186bb8",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nc-roof-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-15b2d836ba583e9e4840.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-15b2d836ba583e9e4840.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 16875,
+      "sha256": "15b2d836ba583e9e484064d85be6eb51a0d6654a0d87da6ae1dde2e6c4a9a53b",
+      "sourcePaths": [
+        "modules/land-planner-v12.mjs"
+      ]
+    },
+    {
+      "file": "v4-15eb0c4cf9527becfc64.css",
+      "url": "/ehya-private-palaces-platforms/v4-15eb0c4cf9527becfc64.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 22567,
+      "sha256": "15eb0c4cf9527becfc645a2fcadc97c4350750af5be03aec8ec10e346c7d8fde",
+      "sourcePaths": [
+        "summary-book.css"
+      ]
+    },
+    {
+      "file": "v4-161b9cb3732967fdd428.js",
+      "url": "/ehya-private-palaces-platforms/v4-161b9cb3732967fdd428.js",
+      "kind": "bootstrap",
+      "mimeType": "text/javascript",
+      "bytes": 4350931,
+      "sha256": "161b9cb3732967fdd428ef6a208fa03c6c5de64a11956081e9d7a052a56ca949",
+      "sourcePaths": []
+    },
+    {
+      "file": "v4-176124bc10952fe6b666.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-176124bc10952fe6b666.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 7519,
+      "sha256": "176124bc10952fe6b6668c1996e4a562ec0eacce9b0e9a1496655ba3021a6774",
+      "sourcePaths": [
+        "modules/land-units-v15.mjs"
+      ]
+    },
+    {
+      "file": "v4-18303efe58b090ddb333.webp",
+      "url": "/ehya-private-palaces-platforms/v4-18303efe58b090ddb333.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 440400,
+      "sha256": "18303efe58b090ddb333af1b7a2a5229bb2baf861ba5cbc4911b16d472d62356",
+      "sourcePaths": [
+        "assets/coastal-story/villa-memory.webp"
+      ]
+    },
+    {
+      "file": "v4-1af579e565d893d26fbb.png",
+      "url": "/ehya-private-palaces-platforms/v4-1af579e565d893d26fbb.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 94082,
+      "sha256": "1af579e565d893d26fbb54bccc73fa45cbd74590345302251c24bfa786c428f7",
+      "sourcePaths": [
+        "assets/coastal-story/coastal-house.png"
+      ]
+    },
+    {
+      "file": "v4-1fe52678b07f027151d7.webp",
+      "url": "/ehya-private-palaces-platforms/v4-1fe52678b07f027151d7.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 93170,
+      "sha256": "1fe52678b07f027151d73dc14ccbdc1d91d6d21bae4dc40404e825cb024a9429",
+      "sourcePaths": [
+        "original-assets/assets/plan-A-site.webp"
+      ]
+    },
+    {
+      "file": "v4-264c54ac29dd86596f46.webp",
+      "url": "/ehya-private-palaces-platforms/v4-264c54ac29dd86596f46.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 72776,
+      "sha256": "264c54ac29dd86596f46d9b57be46615598df474501af25eccfbd0e1246f8b0c",
+      "sourcePaths": [
+        "original-assets/assets/plan-B-first.webp"
+      ]
+    },
+    {
+      "file": "v4-28494dc79a283cb0f3ec.svg",
+      "url": "/ehya-private-palaces-platforms/v4-28494dc79a283cb0f3ec.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 62411,
+      "sha256": "28494dc79a283cb0f3ece170b905ec55a31f33df3f4a2509dab2a1c77fbdc966",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nc-ground-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-28ba334c76f79bb533ad.woff2",
+      "url": "/ehya-private-palaces-platforms/v4-28ba334c76f79bb533ad.woff2",
+      "kind": "asset",
+      "mimeType": "font/woff2",
+      "bytes": 69176,
+      "sha256": "28ba334c76f79bb533ad6c4ccff38fd56f8d3b1cab3157809e44d2433b99e423",
+      "sourcePaths": [
+        "original-assets/assets/ibm-plex-arabic-regular.woff2"
+      ]
+    },
+    {
+      "file": "v4-2e72adf6d05e9498e99f.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-2e72adf6d05e9498e99f.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 6488,
+      "sha256": "2e72adf6d05e9498e99fe3cb7dc1b85dc205f3404c31405ff3a37c1f64c265be",
+      "sourcePaths": [
+        "modules/land-planner-v18.mjs"
+      ]
+    },
+    {
+      "file": "v4-3290835bf6e0c5e24f2b.png",
+      "url": "/ehya-private-palaces-platforms/v4-3290835bf6e0c5e24f2b.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 17290,
+      "sha256": "3290835bf6e0c5e24f2b0d46099dcfacb77d9c141d5ab4bf530c5aa102db8f16",
+      "sourcePaths": [
+        "assets/brand/alrakha-white.png"
+      ]
+    },
+    {
+      "file": "v4-3356ad43456eab4ee0fa.png",
+      "url": "/ehya-private-palaces-platforms/v4-3356ad43456eab4ee0fa.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 63131,
+      "sha256": "3356ad43456eab4ee0fa71a869dd57dc9dc6ede43ad60eec666a72026e217343",
+      "sourcePaths": [
+        "original-assets/assets/plans-c-monochrome-v14/c-ground.png"
+      ]
+    },
+    {
+      "file": "v4-342468711ecbc84c0de6.webp",
+      "url": "/ehya-private-palaces-platforms/v4-342468711ecbc84c0de6.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 119516,
+      "sha256": "342468711ecbc84c0de666108051928747c7d1a4fbd8c321f4cb6eb25e23b35b",
+      "sourcePaths": [
+        "original-assets/assets/plans-ab-verified/b-roof.webp"
+      ]
+    },
+    {
+      "file": "v4-3b039997e94fa857ef0c.svg",
+      "url": "/ehya-private-palaces-platforms/v4-3b039997e94fa857ef0c.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 20432,
+      "sha256": "3b039997e94fa857ef0c081518a7db0bacf2bffd2176af4e87c488939f950240",
+      "sourcePaths": [
+        "assets/private-palaces-logo-white.svg"
+      ]
+    },
+    {
+      "file": "v4-3badd394e5cd983926bd.webp",
+      "url": "/ehya-private-palaces-platforms/v4-3badd394e5cd983926bd.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 189870,
+      "sha256": "3badd394e5cd983926bd11fd5ae29bff80cb051950e399c2ed81e45d618345ca",
+      "sourcePaths": [
+        "original-assets/assets/plans-ab-verified/b-first.webp"
+      ]
+    },
+    {
+      "file": "v4-3ffa4413cad780a06a6a.css",
+      "url": "/ehya-private-palaces-platforms/v4-3ffa4413cad780a06a6a.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 4596,
+      "sha256": "3ffa4413cad780a06a6a14e15b6651110c5ddb999eaecb355d0b13a2f7348809",
+      "sourcePaths": [
+        "v4-summary.css"
+      ]
+    },
+    {
+      "file": "v4-45518e4d192200e0fde2.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-45518e4d192200e0fde2.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 2067423,
+      "sha256": "45518e4d192200e0fde2b4baba928d0f6cfef9e9c0b6fdb5cb2399f82a066607",
+      "sourcePaths": [
+        "assets/photography-v3/candidates/oliver-heathrow-014.jpg"
+      ]
+    },
+    {
+      "file": "v4-46aca15a986d3941dc90.webp",
+      "url": "/ehya-private-palaces-platforms/v4-46aca15a986d3941dc90.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 131826,
+      "sha256": "46aca15a986d3941dc90c267f1166c4d34b7fd6cbd9833f6f30af27d30cce745",
+      "sourcePaths": [
+        "original-assets/assets/plan-B-site.webp"
+      ]
+    },
+    {
+      "file": "v4-49b9f63b8c089e232f66.pdf",
+      "url": "/ehya-private-palaces-platforms/v4-49b9f63b8c089e232f66.pdf",
+      "kind": "asset",
+      "mimeType": "application/pdf",
+      "bytes": 879584,
+      "sha256": "49b9f63b8c089e232f6669783202c585d805dbd95495ccd352f962ff8f83cb32",
+      "sourcePaths": [
+        "original-assets/assets/handbook/marina-specifications-interactive.pdf"
+      ]
+    },
+    {
+      "file": "v4-4a1421e91e771ecf176d.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-4a1421e91e771ecf176d.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 230840,
+      "sha256": "4a1421e91e771ecf176df759f33e88f7bfdda60b1c312a27d75284b72d592bf6",
+      "sourcePaths": [
+        "assets/photography-v3/candidates/nbd-private-062.jpg"
+      ]
+    },
+    {
+      "file": "v4-4a9a8e89a774df85f5f7.webp",
+      "url": "/ehya-private-palaces-platforms/v4-4a9a8e89a774df85f5f7.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 79686,
+      "sha256": "4a9a8e89a774df85f5f7d6b2b0888a6777adcf60011ffbde976705130ab1ac2f",
+      "sourcePaths": [
+        "original-assets/assets/plan-D-ground.webp"
+      ]
+    },
+    {
+      "file": "v4-4bcfe79329d7927716c1.png",
+      "url": "/ehya-private-palaces-platforms/v4-4bcfe79329d7927716c1.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 46535,
+      "sha256": "4bcfe79329d7927716c17ba05896d5b65a5c53e379215f6fdd33805d89f4318c",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nc-ground.png"
+      ]
+    },
+    {
+      "file": "v4-4d78a7c5d85f2e89926a.webp",
+      "url": "/ehya-private-palaces-platforms/v4-4d78a7c5d85f2e89926a.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 36932,
+      "sha256": "4d78a7c5d85f2e89926a82b7b6e46216e0ecef3a88b0c8719b5e55caabd56144",
+      "sourcePaths": [
+        "original-assets/assets/plan-B-second.webp"
+      ]
+    },
+    {
+      "file": "v4-512e183fbf6e77f13bcf.css",
+      "url": "/ehya-private-palaces-platforms/v4-512e183fbf6e77f13bcf.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 13431,
+      "sha256": "512e183fbf6e77f13bcf5ef257a7edc87c654eae4902f76c730f474925551b52",
+      "sourcePaths": [
+        "v4-experience.css"
+      ]
+    },
+    {
+      "file": "v4-5d463a7aca93ab2b1a3d.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-5d463a7aca93ab2b1a3d.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 10313,
+      "sha256": "5d463a7aca93ab2b1a3d8b06f908cbcb2600ea498b701c9fa00b3ce2f1814d60",
+      "sourcePaths": [
+        "modules/land-planner-v13.mjs"
+      ]
+    },
+    {
+      "file": "v4-5d6a5807ab5cf87f3a71.webp",
+      "url": "/ehya-private-palaces-platforms/v4-5d6a5807ab5cf87f3a71.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 61148,
+      "sha256": "5d6a5807ab5cf87f3a710d04769816b649a06f19a35d32663d97a6ac263ea3c1",
+      "sourcePaths": [
+        "original-assets/assets/plan-D-first.webp"
+      ]
+    },
+    {
+      "file": "v4-5dd7a8bcaf2d7cfa8aff.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-5dd7a8bcaf2d7cfa8aff.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 4546,
+      "sha256": "5dd7a8bcaf2d7cfa8aff9e930fff722690fea465c1efcdbcc0d4f25558b68ddf",
+      "sourcePaths": [
+        "design-film.js"
+      ]
+    },
+    {
+      "file": "v4-5ec1fbe5386b0492f2ee.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-5ec1fbe5386b0492f2ee.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 15033,
+      "sha256": "5ec1fbe5386b0492f2ee53dd7e249fe33bfaf667f5e8df2d86ce4000ab1f94f8",
+      "sourcePaths": [
+        "planner-adapter.js"
+      ]
+    },
+    {
+      "file": "v4-5ec7ca90289bd15912e2.webp",
+      "url": "/ehya-private-palaces-platforms/v4-5ec7ca90289bd15912e2.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 113772,
+      "sha256": "5ec7ca90289bd15912e2fd85fa8dedf01e1ae8679de2dc95ce333fe5d6330360",
+      "sourcePaths": [
+        "assets/coastal-story/pattern-leaf.webp"
+      ]
+    },
+    {
+      "file": "v4-5f59bbbdddff8dd6c386.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-5f59bbbdddff8dd6c386.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 189245,
+      "sha256": "5f59bbbdddff8dd6c386fbaffe23ae509d052cd2c890cec62e6517dc0ec16fee",
+      "sourcePaths": [
+        "assets/photography-v3/upgrades-service/julius-detail.jpg"
+      ]
+    },
+    {
+      "file": "v4-5fb921d7cb61caa05b1b.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-5fb921d7cb61caa05b1b.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 46740,
+      "sha256": "5fb921d7cb61caa05b1b22583b29d6fae6b5c497eb3cb1afe2bc1a742edb3ad0",
+      "sourcePaths": [
+        "assets/photography-v3/pdf-fallback/identity-076-02.jpg"
+      ]
+    },
+    {
+      "file": "v4-60c4272178c6574b0245.json",
+      "url": "/ehya-private-palaces-platforms/v4-60c4272178c6574b0245.json",
+      "kind": "asset",
+      "mimeType": "application/json",
+      "bytes": 23439,
+      "sha256": "60c4272178c6574b0245fc360920064a46050d708f9fb86c44db127a22d44fb6",
+      "sourcePaths": [
+        "assets/photography-v3/catalog.json"
+      ]
+    },
+    {
+      "file": "v4-6287f210db4a34902512.webp",
+      "url": "/ehya-private-palaces-platforms/v4-6287f210db4a34902512.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 207092,
+      "sha256": "6287f210db4a34902512204c56ba4a24e6a5137c0caeb71d411b20afd4be394f",
+      "sourcePaths": [
+        "original-assets/assets/plans-ab-verified/a-ground.webp"
+      ]
+    },
+    {
+      "file": "v4-631ee9d11d29c6dc1e4f.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-631ee9d11d29c6dc1e4f.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 677269,
+      "sha256": "631ee9d11d29c6dc1e4f53c498451c8f9308a58acc15fdaf300034f30f4dac62",
+      "sourcePaths": [
+        "assets/photography-v3/upgrades-service/jp-uk.jpg"
+      ]
+    },
+    {
+      "file": "v4-6552d38576279a142699.png",
+      "url": "/ehya-private-palaces-platforms/v4-6552d38576279a142699.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 148080,
+      "sha256": "6552d38576279a1426997b1127de4f6e3d25e48b376225ee45bda969e3137f37",
+      "sourcePaths": [
+        "assets/coastal-story/carved-door.png"
+      ]
+    },
+    {
+      "file": "v4-6693a39a6c9e773c683c.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-6693a39a6c9e773c683c.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 111812,
+      "sha256": "6693a39a6c9e773c683c8c17e4d2f58bb02a4b1f81828cc8f2c6d67ac167b818",
+      "sourcePaths": [
+        "assets/photography-v3/pdf-fallback/identity-085-01.jpg"
+      ]
+    },
+    {
+      "file": "v4-6b281ebe80b602f2d0cc.svg",
+      "url": "/ehya-private-palaces-platforms/v4-6b281ebe80b602f2d0cc.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 58788,
+      "sha256": "6b281ebe80b602f2d0cce9e20e9e9ec024d78adaf4d79be44a177da782f49530",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nc-first-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-6bbc94e492122fe1f980.webp",
+      "url": "/ehya-private-palaces-platforms/v4-6bbc94e492122fe1f980.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 37422,
+      "sha256": "6bbc94e492122fe1f9803aaa673c02497d3ab405430ac912af40ef5ee2b6c70d",
+      "sourcePaths": [
+        "original-assets/assets/plan-D-site.webp"
+      ]
+    },
+    {
+      "file": "v4-7297a15e5bfdfb12c0df.svg",
+      "url": "/ehya-private-palaces-platforms/v4-7297a15e5bfdfb12c0df.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 45487,
+      "sha256": "7297a15e5bfdfb12c0df41d929af0c975c5b1c7e43ef69889c1eff2e521c482e",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nb-roof-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-7360078602291c2ed451.woff2",
+      "url": "/ehya-private-palaces-platforms/v4-7360078602291c2ed451.woff2",
+      "kind": "asset",
+      "mimeType": "font/woff2",
+      "bytes": 73776,
+      "sha256": "7360078602291c2ed4512e70dc1218ec976e4f56ba61e1313881b3c82dd6ba6f",
+      "sourcePaths": [
+        "original-assets/assets/ibm-plex-arabic-semibold.woff2"
+      ]
+    },
+    {
+      "file": "v4-7505e0b756062fe41095.png",
+      "url": "/ehya-private-palaces-platforms/v4-7505e0b756062fe41095.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 29959,
+      "sha256": "7505e0b756062fe41095c646707f163e3e6d4560b0a669d9aa4d8e290515f02c",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nc-roof.png"
+      ]
+    },
+    {
+      "file": "v4-78033664fd37f16130f0.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-78033664fd37f16130f0.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 49211,
+      "sha256": "78033664fd37f16130f023ddb9ac424593c16e571c6ade3cd0aacdce2c6b0b3a",
+      "sourcePaths": [
+        "assets/photography-v3/pdf-fallback/identity-056-03.jpg"
+      ]
+    },
+    {
+      "file": "v4-78070c8ef1a21eb83e1c.css",
+      "url": "/ehya-private-palaces-platforms/v4-78070c8ef1a21eb83e1c.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 21380,
+      "sha256": "78070c8ef1a21eb83e1ce29e203babb98787238e4e3259c7937308f640612108",
+      "sourcePaths": [
+        "v3-experience.css"
+      ]
+    },
+    {
+      "file": "v4-78c51cccc630ef00ba1b.css",
+      "url": "/ehya-private-palaces-platforms/v4-78c51cccc630ef00ba1b.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 5316,
+      "sha256": "78c51cccc630ef00ba1b404cd721edb3dab9b50e658136c3fb31fccd0c8b314a",
+      "sourcePaths": [
+        "partner-branding.css"
+      ]
+    },
+    {
+      "file": "v4-79515e6739c0bbd6b6be.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-79515e6739c0bbd6b6be.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 109059,
+      "sha256": "79515e6739c0bbd6b6be2ebba29cbadab0dcdb75920b4999fd1ae30a51b454b5",
+      "sourcePaths": [
+        "assets/photography-v3/upgrades-service/fab-banner.jpg"
+      ]
+    },
+    {
+      "file": "v4-7fa6cfdc4394f8de22ee.svg",
+      "url": "/ehya-private-palaces-platforms/v4-7fa6cfdc4394f8de22ee.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 62590,
+      "sha256": "7fa6cfdc4394f8de22ee432e20ffcc4c0032cd789cc09a5cc163fe50b8d90561",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/na-ground-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-8084d5b0abc2cf368329.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-8084d5b0abc2cf368329.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 6195,
+      "sha256": "8084d5b0abc2cf368329949823ddeb418212ccb74adab3d31643880e42651315",
+      "sourcePaths": [
+        "modules/land-planner-v16.mjs"
+      ]
+    },
+    {
+      "file": "v4-82eaa289b789ba89c404.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-82eaa289b789ba89c404.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 4278,
+      "sha256": "82eaa289b789ba89c4040aebecf4068d0e9a2f988108ce45556dd4de6c9ef903",
+      "sourcePaths": [
+        "modules/palace-icons-v9.mjs"
+      ]
+    },
+    {
+      "file": "v4-8604bdc66616325697b6.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-8604bdc66616325697b6.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 20811,
+      "sha256": "8604bdc66616325697b6278bc3890a230ad22f99bed610f02d9d8ecb8b4082ae",
+      "sourcePaths": [
+        "modules/geometry-v7.mjs"
+      ]
+    },
+    {
+      "file": "v4-864e20344ee5d52575a9.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-864e20344ee5d52575a9.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 17577,
+      "sha256": "864e20344ee5d52575a991dd9fa1c74bd2e39b26a8f26d6f77e298a45db4f960",
+      "sourcePaths": [
+        "coastal-v4.js"
+      ]
+    },
+    {
+      "file": "v4-866b75e3013005692e89.png",
+      "url": "/ehya-private-palaces-platforms/v4-866b75e3013005692e89.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 22318,
+      "sha256": "866b75e3013005692e89ec9d0cf749b8ce55adab4412e5b1600aac9bb96a6c5a",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nc-site.png"
+      ]
+    },
+    {
+      "file": "v4-8982eb4d703ed6030e07.svg",
+      "url": "/ehya-private-palaces-platforms/v4-8982eb4d703ed6030e07.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 30124,
+      "sha256": "8982eb4d703ed6030e07dc20a12e67c577cf9aaac0c9c52c6af0a7dc0ec8d74e",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nc-site-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-89f052f03d3f59c2a9a2.webp",
+      "url": "/ehya-private-palaces-platforms/v4-89f052f03d3f59c2a9a2.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 357454,
+      "sha256": "89f052f03d3f59c2a9a203b4968522c32cf1441e3c87f5ce34a7f3dff1ea1d7f",
+      "sourcePaths": [
+        "assets/coastal-story/villa-continuity.webp"
+      ]
+    },
+    {
+      "file": "v4-8b83a78fd44e1b90f4cd.png",
+      "url": "/ehya-private-palaces-platforms/v4-8b83a78fd44e1b90f4cd.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 28665,
+      "sha256": "8b83a78fd44e1b90f4cdb0aeb5f3de2105615eba1bb95575b43b861ab5ef97af",
+      "sourcePaths": [
+        "assets/brand/alrakha-green.png"
+      ]
+    },
+    {
+      "file": "v4-8cab45358cac07ea348b.webp",
+      "url": "/ehya-private-palaces-platforms/v4-8cab45358cac07ea348b.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 58710,
+      "sha256": "8cab45358cac07ea348bffcc1c450c8f4a03bc2196e345448b7fb881150151d5",
+      "sourcePaths": [
+        "original-assets/assets/plan-C-ground.webp"
+      ]
+    },
+    {
+      "file": "v4-8f9fc11ef64f35de033f.webp",
+      "url": "/ehya-private-palaces-platforms/v4-8f9fc11ef64f35de033f.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 139608,
+      "sha256": "8f9fc11ef64f35de033f987353449ab4e14f07e4883e5206df960644454924c9",
+      "sourcePaths": [
+        "original-assets/assets/plans-ab-verified/a-roof.webp"
+      ]
+    },
+    {
+      "file": "v4-9046818e36a96f068616.png",
+      "url": "/ehya-private-palaces-platforms/v4-9046818e36a96f068616.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 43818,
+      "sha256": "9046818e36a96f068616efb2266af1c07f300e5ac8098d94476decd7a92f7234",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nc-first.png"
+      ]
+    },
+    {
+      "file": "v4-907fcaff4d60bb26668d.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-907fcaff4d60bb26668d.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 211504,
+      "sha256": "907fcaff4d60bb26668d668b58142cfb10608bb3727999340c23f65d38c7efb6",
+      "sourcePaths": [
+        "modules/clipper-v11.mjs"
+      ]
+    },
+    {
+      "file": "v4-910f1bc7f1143bd53027.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-910f1bc7f1143bd53027.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 120918,
+      "sha256": "910f1bc7f1143bd53027e6ef85a5d786078585cb24fd8e6f7340cf0655378fc0",
+      "sourcePaths": [
+        "map-details.js"
+      ]
+    },
+    {
+      "file": "v4-958adf3a64c59874d167.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-958adf3a64c59874d167.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 24445,
+      "sha256": "958adf3a64c59874d1672177b4ef1dcf6ebb3d9f1a7ada5b8e3816387ce218a4",
+      "sourcePaths": [
+        "summary-book.js"
+      ]
+    },
+    {
+      "file": "v4-9709f80d7a70b948ef76.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-9709f80d7a70b948ef76.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 15983,
+      "sha256": "9709f80d7a70b948ef76fb39e6e723d01a9493043cd0aea5f7431832ee3241a9",
+      "sourcePaths": [
+        "modules/land-planner-v11.mjs"
+      ]
+    },
+    {
+      "file": "v4-98697048d7e191197e99.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-98697048d7e191197e99.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 46719,
+      "sha256": "98697048d7e191197e990e3adce9cfb4ace530749aa979aefea8f81936d77b58",
+      "sourcePaths": [
+        "app.js"
+      ]
+    },
+    {
+      "file": "v4-9a09e7e26228a88127ed.png",
+      "url": "/ehya-private-palaces-platforms/v4-9a09e7e26228a88127ed.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 49035,
+      "sha256": "9a09e7e26228a88127ed2979fb1ea8a6b9b5f52d92470d1b6250b38f5b4a3508",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nb-first.png"
+      ]
+    },
+    {
+      "file": "v4-9c014cce729e235f66b3.webp",
+      "url": "/ehya-private-palaces-platforms/v4-9c014cce729e235f66b3.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 29534,
+      "sha256": "9c014cce729e235f66b3b0e4382870234978f5c93cf6bc4a8f6ee2843e89727a",
+      "sourcePaths": [
+        "original-assets/assets/plan-C-second.webp"
+      ]
+    },
+    {
+      "file": "v4-9dccb6b40d52e6ad999d.css",
+      "url": "/ehya-private-palaces-platforms/v4-9dccb6b40d52e6ad999d.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 27112,
+      "sha256": "9dccb6b40d52e6ad999d0679a198f4d3474699162ae3402aa71cb64667cce430",
+      "sourcePaths": [
+        "v2-experience.css"
+      ]
+    },
+    {
+      "file": "v4-9e31c4788624049bc02c.svg",
+      "url": "/ehya-private-palaces-platforms/v4-9e31c4788624049bc02c.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 65744,
+      "sha256": "9e31c4788624049bc02c2ac1a8ffb3b4a25b0ca81d194ecf27fadf7af995d1cc",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nb-first-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-a0241e18fc24535edea3.webp",
+      "url": "/ehya-private-palaces-platforms/v4-a0241e18fc24535edea3.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 95628,
+      "sha256": "a0241e18fc24535edea333a0f646bd41951d2002fe490b35ed9e595311810c24",
+      "sourcePaths": [
+        "original-assets/assets/plan-B-ground.webp"
+      ]
+    },
+    {
+      "file": "v4-a0417ea26d3deeabea15.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-a0417ea26d3deeabea15.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 23021,
+      "sha256": "a0417ea26d3deeabea1542bf92cf7e33fbb86d8199606d58b2f7ded3ca45d44f",
+      "sourcePaths": [
+        "modules/planning-scene-v16.mjs"
+      ]
+    },
+    {
+      "file": "v4-a0495fc369f816397516.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-a0495fc369f816397516.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 15278,
+      "sha256": "a0495fc369f816397516b692a0a6e5b518f1f24113dc93f43f2f42f3c155a027",
+      "sourcePaths": [
+        "quantity-calculator.js"
+      ]
+    },
+    {
+      "file": "v4-a0c6df10d7ade47301f8.png",
+      "url": "/ehya-private-palaces-platforms/v4-a0c6df10d7ade47301f8.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 70743,
+      "sha256": "a0c6df10d7ade47301f8559ea495c6ee35d5076d544f1772ed2da65a22949c1d",
+      "sourcePaths": [
+        "original-assets/assets/plans-c-monochrome-v14/c-roof.png"
+      ]
+    },
+    {
+      "file": "v4-a18a045c4c64ea2a5abe.css",
+      "url": "/ehya-private-palaces-platforms/v4-a18a045c4c64ea2a5abe.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 1429,
+      "sha256": "a18a045c4c64ea2a5abe1aee68ca6a0696de860c874d765b12a73226472a1345",
+      "sourcePaths": [
+        "map-details.css"
+      ]
+    },
+    {
+      "file": "v4-a250eddb663f0a6fff1b.png",
+      "url": "/ehya-private-palaces-platforms/v4-a250eddb663f0a6fff1b.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 48091,
+      "sha256": "a250eddb663f0a6fff1be74f7349ff8002b898e7de1d388cdac5ec16129ce42a",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nb-ground.png"
+      ]
+    },
+    {
+      "file": "v4-af8475e798408f7cf7de.svg",
+      "url": "/ehya-private-palaces-platforms/v4-af8475e798408f7cf7de.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 6168,
+      "sha256": "af8475e798408f7cf7de6ee15dc605c61262765d5c1035466fe65a1db4689411",
+      "sourcePaths": [
+        "assets/brand/ehya-white.svg"
+      ]
+    },
+    {
+      "file": "v4-b0842a15919c6afc2b14.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-b0842a15919c6afc2b14.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 16292,
+      "sha256": "b0842a15919c6afc2b1494cfaf3d723a532d648b3c8714669166480662063136",
+      "sourcePaths": [
+        "modules/parcel-concept-v8.mjs"
+      ]
+    },
+    {
+      "file": "v4-b189ef5d520a1775e71b.png",
+      "url": "/ehya-private-palaces-platforms/v4-b189ef5d520a1775e71b.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 20001,
+      "sha256": "b189ef5d520a1775e71b302aa774be0837b768dbd9b116838a08bf6de9083e09",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/na-site.png"
+      ]
+    },
+    {
+      "file": "v4-b1b977272a38f0b2eb93.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-b1b977272a38f0b2eb93.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 1754864,
+      "sha256": "b1b977272a38f0b2eb93a77d595802b48440e757d4ca6e18ec62bb2ed04da4d1",
+      "sourcePaths": [
+        "assets/photography-v3/upgrades-coastal/retal-bath-native.jpg"
+      ]
+    },
+    {
+      "file": "v4-b2c0d3e2f0e8a0ea9d7d.svg",
+      "url": "/ehya-private-palaces-platforms/v4-b2c0d3e2f0e8a0ea9d7d.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 6168,
+      "sha256": "b2c0d3e2f0e8a0ea9d7da576ea30a4c56d59724610ea7b444f635413fecb3235",
+      "sourcePaths": [
+        "assets/brand/ehya-green.svg"
+      ]
+    },
+    {
+      "file": "v4-b30a92c14eaf579287f1.webp",
+      "url": "/ehya-private-palaces-platforms/v4-b30a92c14eaf579287f1.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 49080,
+      "sha256": "b30a92c14eaf579287f16f57e186f4e5c099d480a09f90398fc71f347d47a45d",
+      "sourcePaths": [
+        "original-assets/assets/plan-C-first.webp"
+      ]
+    },
+    {
+      "file": "v4-b7fb2e5ccda3c88c0795.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-b7fb2e5ccda3c88c0795.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 668,
+      "sha256": "b7fb2e5ccda3c88c0795558aa04fefa2c482f2b00e94194d1871481e0e603363",
+      "sourcePaths": [
+        "royal-icons.js"
+      ]
+    },
+    {
+      "file": "v4-ba4245764c4bc19cb83a.svg",
+      "url": "/ehya-private-palaces-platforms/v4-ba4245764c4bc19cb83a.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 27260,
+      "sha256": "ba4245764c4bc19cb83a80357b0aced02662255de715a7ca00e4135617305cba",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nb-site-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-bad8f8f56ef8f60e39f8.webp",
+      "url": "/ehya-private-palaces-platforms/v4-bad8f8f56ef8f60e39f8.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 190170,
+      "sha256": "bad8f8f56ef8f60e39f8d44feb6a1b641cb3816527d6c389dfdbda869b35fc7e",
+      "sourcePaths": [
+        "original-assets/assets/plans-ab-verified/a-first.webp"
+      ]
+    },
+    {
+      "file": "v4-bd2d91cbe66f46f088c1.png",
+      "url": "/ehya-private-palaces-platforms/v4-bd2d91cbe66f46f088c1.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 33843,
+      "sha256": "bd2d91cbe66f46f088c142be6620975d237aa51833cc86061065ba20cbe77351",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nb-roof.png"
+      ]
+    },
+    {
+      "file": "v4-be162f2b624ebbf3bb1c.woff2",
+      "url": "/ehya-private-palaces-platforms/v4-be162f2b624ebbf3bb1c.woff2",
+      "kind": "asset",
+      "mimeType": "font/woff2",
+      "bytes": 71008,
+      "sha256": "be162f2b624ebbf3bb1c886d1f9b31622322134d0cfed64649245fb1ef79fd57",
+      "sourcePaths": [
+        "original-assets/assets/ibm-plex-arabic-bold.woff2"
+      ]
+    },
+    {
+      "file": "v4-beb49b0462db20af4e59.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-beb49b0462db20af4e59.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 398263,
+      "sha256": "beb49b0462db20af4e59dfd7545f22b94cb363fb2d1abe45dd166f2a69b919e6",
+      "sourcePaths": [
+        "assets/photography/family-table.jpg"
+      ]
+    },
+    {
+      "file": "v4-c2c501ab8d5f18235226.svg",
+      "url": "/ehya-private-palaces-platforms/v4-c2c501ab8d5f18235226.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 20432,
+      "sha256": "c2c501ab8d5f182352264657ab0912ea0682360431c0df04b9b1f75153e03db3",
+      "sourcePaths": [
+        "assets/private-palaces-logo-green.svg"
+      ]
+    },
+    {
+      "file": "v4-c2fafa7a5a8732811745.png",
+      "url": "/ehya-private-palaces-platforms/v4-c2fafa7a5a8732811745.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 48620,
+      "sha256": "c2fafa7a5a87328117457fa51d6c8426b2f2125bb827dc916e6064fefe5174b4",
+      "sourcePaths": [
+        "original-assets/assets/plans-c-monochrome-v14/c-first.png"
+      ]
+    },
+    {
+      "file": "v4-c30893de751a9361834b.webp",
+      "url": "/ehya-private-palaces-platforms/v4-c30893de751a9361834b.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 300904,
+      "sha256": "c30893de751a9361834b4598ae1c8f13c3e8612b99230361b7c322fe112161fc",
+      "sourcePaths": [
+        "assets/coastal-story/villa-today.webp"
+      ]
+    },
+    {
+      "file": "v4-c309775b822d05bbbaf4.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-c309775b822d05bbbaf4.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 58092,
+      "sha256": "c309775b822d05bbbaf4166a9f109c0a68da863d920eec1d756726bb6df3deb5",
+      "sourcePaths": [
+        "modules/handbook-catalog.mjs"
+      ]
+    },
+    {
+      "file": "v4-ca5ccbb29dbd78b1265d.png",
+      "url": "/ehya-private-palaces-platforms/v4-ca5ccbb29dbd78b1265d.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 20170,
+      "sha256": "ca5ccbb29dbd78b1265d8030301b464f0ca89aff0ad0a1f4f8fce0f360d3e34d",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/nb-site.png"
+      ]
+    },
+    {
+      "file": "v4-cc9592ef7fe95b3b2190.webp",
+      "url": "/ehya-private-palaces-platforms/v4-cc9592ef7fe95b3b2190.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 39772,
+      "sha256": "cc9592ef7fe95b3b21901788882ae9b509b8dd9b6eb5951950c7c9a09e4f8bb7",
+      "sourcePaths": [
+        "original-assets/assets/plan-C-site.webp"
+      ]
+    },
+    {
+      "file": "v4-d27d662347a029e0895f.webp",
+      "url": "/ehya-private-palaces-platforms/v4-d27d662347a029e0895f.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 1553364,
+      "sha256": "d27d662347a029e0895f4606e901ae961e8349c3ed18da0c35b254fe3e12b91a",
+      "sourcePaths": [
+        "assets/photography-v4/aman-new-york-window-edited.webp"
+      ]
+    },
+    {
+      "file": "v4-d448d41904cec78ff7ca.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-d448d41904cec78ff7ca.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 149477,
+      "sha256": "d448d41904cec78ff7ca873017fa7b1345e1e0d2e6e71ae9a3cbe6d2a9ad08fe",
+      "sourcePaths": [
+        "assets/photography-v3/upgrades-coastal/darglobal-dining-esmeralda.jpg"
+      ]
+    },
+    {
+      "file": "v4-d49e0e16f31328b08248.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-d49e0e16f31328b08248.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 4268719,
+      "sha256": "d49e0e16f31328b082480794fa0f45a261832cfbf549141d43824fb64ef3af98",
+      "sourcePaths": [
+        "assets/photography-v3/candidates/core-new-york-009.jpg"
+      ]
+    },
+    {
+      "file": "v4-d805f628a9269a5d3830.svg",
+      "url": "/ehya-private-palaces-platforms/v4-d805f628a9269a5d3830.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 60567,
+      "sha256": "d805f628a9269a5d38301bca0ab4e41b2cf7e69c7ac5b8a24df518b91baa4eff",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/na-first-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-d92e9192896e289b7b41.svg",
+      "url": "/ehya-private-palaces-platforms/v4-d92e9192896e289b7b41.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 27028,
+      "sha256": "d92e9192896e289b7b41d1ca6e0e65a8090f8d80932ace8a0a2d50ffe745c2dc",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/na-site-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-d99e6163ca019dda3363.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-d99e6163ca019dda3363.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 7832,
+      "sha256": "d99e6163ca019dda3363264288f51272779a993bb7da248c1267c9542fd0c467",
+      "sourcePaths": [
+        "policy.js"
+      ]
+    },
+    {
+      "file": "v4-dbb311a09f6f977caa4e.svg",
+      "url": "/ehya-private-palaces-platforms/v4-dbb311a09f6f977caa4e.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 882367,
+      "sha256": "dbb311a09f6f977caa4e96c4d8c590b2b00e8ebb4ed449a71067ebc447c105c4",
+      "sourcePaths": [
+        "original-assets/assets/masterplan-neutral-v13.svg"
+      ]
+    },
+    {
+      "file": "v4-dff4d3b4576e543a1d27.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-dff4d3b4576e543a1d27.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 104005,
+      "sha256": "dff4d3b4576e543a1d277ebe01e3d6e58e318afc7e56e4739390e621083c4dcb",
+      "sourcePaths": [
+        "assets/photography-v3/pdf-fallback/world-037-03.jpg"
+      ]
+    },
+    {
+      "file": "v4-e1a08b639bc9e0791347.webp",
+      "url": "/ehya-private-palaces-platforms/v4-e1a08b639bc9e0791347.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 247770,
+      "sha256": "e1a08b639bc9e0791347a033b3d6b1fa6dffbacd23a4731eee0f2942c750e968",
+      "sourcePaths": [
+        "assets/coastal-story/wooden-mashrabiya.webp"
+      ]
+    },
+    {
+      "file": "v4-e447c175e80ad620d341.html",
+      "url": "/ehya-private-palaces-platforms/v4-e447c175e80ad620d341.html",
+      "kind": "guide",
+      "mimeType": "text/html",
+      "bytes": 2371174,
+      "sha256": "e447c175e80ad620d341237b2fc6bd08c518487366ec387953866e30c9930882",
+      "sourcePaths": [
+        "guide.html"
+      ]
+    },
+    {
+      "file": "v4-e5d141a253e474598460.png",
+      "url": "/ehya-private-palaces-platforms/v4-e5d141a253e474598460.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 46670,
+      "sha256": "e5d141a253e4745984605ab5c04dc464aeb19df6b4987b13cb70e1f44cead696",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/na-ground.png"
+      ]
+    },
+    {
+      "file": "v4-e5fab2e4cf6faf4bacdf.woff2",
+      "url": "/ehya-private-palaces-platforms/v4-e5fab2e4cf6faf4bacdf.woff2",
+      "kind": "asset",
+      "mimeType": "font/woff2",
+      "bytes": 72852,
+      "sha256": "e5fab2e4cf6faf4bacdffbd7f6134623554d48b5d6c2c6c0fa6c1cbe90a49298",
+      "sourcePaths": [
+        "original-assets/assets/ibm-plex-arabic-light.woff2"
+      ]
+    },
+    {
+      "file": "v4-e804e02db1d5535347bd.png",
+      "url": "/ehya-private-palaces-platforms/v4-e804e02db1d5535347bd.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 45153,
+      "sha256": "e804e02db1d5535347bd3e899c1477ac2d61dd12fa0d309cb670529c25c198a8",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/na-first.png"
+      ]
+    },
+    {
+      "file": "v4-e80b8c8eb5fb43204fcb.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-e80b8c8eb5fb43204fcb.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 2291499,
+      "sha256": "e80b8c8eb5fb43204fcbadc9053a450e20a05234351b8fe566688d547d35969f",
+      "sourcePaths": [
+        "assets/photography-v3/candidates/elie-etoile-025.jpg"
+      ]
+    },
+    {
+      "file": "v4-e8ed4ab6bde0af9ed548.webp",
+      "url": "/ehya-private-palaces-platforms/v4-e8ed4ab6bde0af9ed548.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 73610,
+      "sha256": "e8ed4ab6bde0af9ed54821f8e5f38a0dd090ef4764ba0bc6fe682ee4b2ec3ddf",
+      "sourcePaths": [
+        "assets/coastal-story/pattern-geometry.webp"
+      ]
+    },
+    {
+      "file": "v4-eb07c031f544fdb92e22.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-eb07c031f544fdb92e22.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 37637,
+      "sha256": "eb07c031f544fdb92e224a9c76c7982eee2cfec5d42ebe1fec9055b2d0e4121d",
+      "sourcePaths": [
+        "modules/land-planner-v15.mjs"
+      ]
+    },
+    {
+      "file": "v4-f00a9e751934dc6bd2db.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-f00a9e751934dc6bd2db.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 2000839,
+      "sha256": "f00a9e751934dc6bd2dbd6449c580a0d8c165acc7fd7cf8ecd90ad7f97497f99",
+      "sourcePaths": [
+        "assets/photography-v3/candidates/bentley-batur-full-extra-000.jpg"
+      ]
+    },
+    {
+      "file": "v4-f0466798585159b58a9c.css",
+      "url": "/ehya-private-palaces-platforms/v4-f0466798585159b58a9c.css",
+      "kind": "stylesheet",
+      "mimeType": "text/css",
+      "bytes": 40235,
+      "sha256": "f0466798585159b58a9c99a426b03a4fb0918e1268f8fe61bcb2c4c2099e45ba",
+      "sourcePaths": [
+        "style.css"
+      ]
+    },
+    {
+      "file": "v4-f077053b64b1be1a51e4.svg",
+      "url": "/ehya-private-palaces-platforms/v4-f077053b64b1be1a51e4.svg",
+      "kind": "asset",
+      "mimeType": "image/svg+xml",
+      "bytes": 51108,
+      "sha256": "f077053b64b1be1a51e486a6b446c1362a77ccdc0fb1d2b4d44215a8b2a4feaa",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/na-roof-registered.svg"
+      ]
+    },
+    {
+      "file": "v4-f2c157b9d33d72b7e306.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-f2c157b9d33d72b7e306.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 9223,
+      "sha256": "f2c157b9d33d72b7e30686c0dda5251ffd2cb5ab845bbfc1404c98500f13d929",
+      "sourcePaths": [
+        "v4-experience.js"
+      ]
+    },
+    {
+      "file": "v4-f5f250cb1f2571cce0bd.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-f5f250cb1f2571cce0bd.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 235510,
+      "sha256": "f5f250cb1f2571cce0bd72a9f271c3b289fa054d6cf5883ff0fdc2017fb381de",
+      "sourcePaths": [
+        "assets/photography-v3/candidates/riyad-private-032.jpg"
+      ]
+    },
+    {
+      "file": "v4-f8f83957693bd3980203.pdf",
+      "url": "/ehya-private-palaces-platforms/v4-f8f83957693bd3980203.pdf",
+      "kind": "asset",
+      "mimeType": "application/pdf",
+      "bytes": 1150061,
+      "sha256": "f8f83957693bd3980203c0b7bcdfc3acb532de2a787a549787032d31ae6e5d5b",
+      "sourcePaths": [
+        "original-assets/assets/survey-brochure.pdf"
+      ]
+    },
+    {
+      "file": "v4-fbe684f463518f3f6736.webp",
+      "url": "/ehya-private-palaces-platforms/v4-fbe684f463518f3f6736.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 215828,
+      "sha256": "fbe684f463518f3f67360c2ff0ad99b7fed368c6c5d13d9a6a8c488352470a54",
+      "sourcePaths": [
+        "original-assets/assets/plans-ab-verified/b-ground.webp"
+      ]
+    },
+    {
+      "file": "v4-fcceb894d4725e56e8df.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-fcceb894d4725e56e8df.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 1274379,
+      "sha256": "fcceb894d4725e56e8df130b07579ee37d9b76f05675f54d62d46a1701106683",
+      "sourcePaths": [
+        "assets/photography-v3/candidates/aman-tokyo-lounge-to-private-dining-jpg.jpg"
+      ]
+    },
+    {
+      "file": "v4-fd0f8f3b51aeabaa7cf1.webp",
+      "url": "/ehya-private-palaces-platforms/v4-fd0f8f3b51aeabaa7cf1.webp",
+      "kind": "asset",
+      "mimeType": "image/webp",
+      "bytes": 57936,
+      "sha256": "fd0f8f3b51aeabaa7cf1fe36508dc466405257452181d37f08315ea66549e06e",
+      "sourcePaths": [
+        "original-assets/assets/plan-D-second.webp"
+      ]
+    },
+    {
+      "file": "v4-fd5d82b0caa91fb7f15d.png",
+      "url": "/ehya-private-palaces-platforms/v4-fd5d82b0caa91fb7f15d.png",
+      "kind": "asset",
+      "mimeType": "image/png",
+      "bytes": 38056,
+      "sha256": "fd5d82b0caa91fb7f15dc2da4ee3aa42ed1551861a02804af93da888fa96b0d6",
+      "sourcePaths": [
+        "original-assets/assets/plans-new-v15/na-roof.png"
+      ]
+    },
+    {
+      "file": "v4-fd85d2d10e450f639f24.mjs",
+      "url": "/ehya-private-palaces-platforms/v4-fd85d2d10e450f639f24.mjs",
+      "kind": "module",
+      "mimeType": "text/javascript",
+      "bytes": 4109,
+      "sha256": "fd85d2d10e450f639f24540876bcfcdbb972e596fbd01d71ee167c1c07b15a6d",
+      "sourcePaths": [
+        "demo-request.js"
+      ]
+    },
+    {
+      "file": "v4-fed225490fb0f2d2f8f8.jpg",
+      "url": "/ehya-private-palaces-platforms/v4-fed225490fb0f2d2f8f8.jpg",
+      "kind": "asset",
+      "mimeType": "image/jpeg",
+      "bytes": 54781,
+      "sha256": "fed225490fb0f2d2f8f8dda4df0fb9495fd2940e1002f0ee11695a579a44ddc5",
+      "sourcePaths": [
+        "assets/photography-v3/pdf-fallback/identity-061-02.jpg"
+      ]
+    }
+  ],
+  "resourceCount": 127,
+  "totalResourceBytes": 34363550,
+  "totalBytes": 34466359,
+  "totalBytesDefinition": "Index plus every unique fingerprinted resource; excludes this manifest to avoid self-referential hashing.",
+  "sourceHashes": {
+    "app.js": "e883a8c82d61dd48b82416ea023998b9a9be9bc0cddeb45ffc8c242382494224",
+    "assets/brand/alrakha-green.png": "8b83a78fd44e1b90f4cdb0aeb5f3de2105615eba1bb95575b43b861ab5ef97af",
+    "assets/brand/alrakha-white.png": "3290835bf6e0c5e24f2b0d46099dcfacb77d9c141d5ab4bf530c5aa102db8f16",
+    "assets/brand/ehya-green.svg": "b2c0d3e2f0e8a0ea9d7da576ea30a4c56d59724610ea7b444f635413fecb3235",
+    "assets/brand/ehya-white.svg": "af8475e798408f7cf7de6ee15dc605c61262765d5c1035466fe65a1db4689411",
+    "assets/coastal-story/carved-door.png": "6552d38576279a1426997b1127de4f6e3d25e48b376225ee45bda969e3137f37",
+    "assets/coastal-story/coastal-house.png": "1af579e565d893d26fbb54bccc73fa45cbd74590345302251c24bfa786c428f7",
+    "assets/coastal-story/pattern-flower.webp": "0cb45c3c21f905c5b3eb514a752679c3f243a21633f236cf34dadfc66f7117cf",
+    "assets/coastal-story/pattern-geometry.webp": "e8ed4ab6bde0af9ed54821f8e5f38a0dd090ef4764ba0bc6fe682ee4b2ec3ddf",
+    "assets/coastal-story/pattern-leaf.webp": "5ec7ca90289bd15912e2fd85fa8dedf01e1ae8679de2dc95ce333fe5d6330360",
+    "assets/coastal-story/villa-continuity.webp": "89f052f03d3f59c2a9a203b4968522c32cf1441e3c87f5ce34a7f3dff1ea1d7f",
+    "assets/coastal-story/villa-memory.webp": "18303efe58b090ddb333af1b7a2a5229bb2baf861ba5cbc4911b16d472d62356",
+    "assets/coastal-story/villa-today.webp": "c30893de751a9361834b4598ae1c8f13c3e8612b99230361b7c322fe112161fc",
+    "assets/coastal-story/wooden-mashrabiya.webp": "e1a08b639bc9e0791347a033b3d6b1fa6dffbacd23a4731eee0f2942c750e968",
+    "assets/photography-v3/candidates/aman-tokyo-lounge-to-private-dining-jpg.jpg": "fcceb894d4725e56e8df130b07579ee37d9b76f05675f54d62d46a1701106683",
+    "assets/photography-v3/candidates/bentley-batur-full-extra-000.jpg": "f00a9e751934dc6bd2dbd6449c580a0d8c165acc7fd7cf8ecd90ad7f97497f99",
+    "assets/photography-v3/candidates/core-new-york-009.jpg": "d49e0e16f31328b082480794fa0f45a261832cfbf549141d43824fb64ef3af98",
+    "assets/photography-v3/candidates/dolce-living-match-extra-000.jpg": "0c7b746e3fa20efe0b9c441ee43b96307a101fed8ea69641071976030a309cf3",
+    "assets/photography-v3/candidates/elie-etoile-025.jpg": "e80b8c8eb5fb43204fcbadc9053a450e20a05234351b8fe566688d547d35969f",
+    "assets/photography-v3/candidates/nbd-private-062.jpg": "4a1421e91e771ecf176df759f33e88f7bfdda60b1c312a27d75284b72d592bf6",
+    "assets/photography-v3/candidates/oliver-heathrow-014.jpg": "45518e4d192200e0fde2b4baba928d0f6cfef9e9c0b6fdb5cb2399f82a066607",
+    "assets/photography-v3/candidates/riyad-private-032.jpg": "f5f250cb1f2571cce0bd72a9f271c3b289fa054d6cf5883ff0fdc2017fb381de",
+    "assets/photography-v3/catalog.json": "60c4272178c6574b0245fc360920064a46050d708f9fb86c44db127a22d44fb6",
+    "assets/photography-v3/pdf-fallback/identity-056-03.jpg": "78033664fd37f16130f023ddb9ac424593c16e571c6ade3cd0aacdce2c6b0b3a",
+    "assets/photography-v3/pdf-fallback/identity-061-02.jpg": "fed225490fb0f2d2f8f8dda4df0fb9495fd2940e1002f0ee11695a579a44ddc5",
+    "assets/photography-v3/pdf-fallback/identity-067-03.jpg": "0361b828c0c46c22cd488a1cb259e0b30ce4d9826f2a189cba9ed42ca8305a9d",
+    "assets/photography-v3/pdf-fallback/identity-069-03.jpg": "0789a0ea144f49917c054e8cb3ddcb6ea4be984596be55b227132969b10fa37d",
+    "assets/photography-v3/pdf-fallback/identity-076-02.jpg": "5fb921d7cb61caa05b1b22583b29d6fae6b5c497eb3cb1afe2bc1a742edb3ad0",
+    "assets/photography-v3/pdf-fallback/identity-085-01.jpg": "6693a39a6c9e773c683c8c17e4d2f58bb02a4b1f81828cc8f2c6d67ac167b818",
+    "assets/photography-v3/pdf-fallback/world-037-03.jpg": "dff4d3b4576e543a1d277ebe01e3d6e58e318afc7e56e4739390e621083c4dcb",
+    "assets/photography-v3/upgrades-coastal/darglobal-dining-esmeralda.jpg": "d448d41904cec78ff7ca873017fa7b1345e1e0d2e6e71ae9a3cbe6d2a9ad08fe",
+    "assets/photography-v3/upgrades-coastal/retal-bath-native.jpg": "b1b977272a38f0b2eb93a77d595802b48440e757d4ca6e18ec62bb2ed04da4d1",
+    "assets/photography-v3/upgrades-service/fab-banner.jpg": "79515e6739c0bbd6b6be2ebba29cbadab0dcdb75920b4999fd1ae30a51b454b5",
+    "assets/photography-v3/upgrades-service/jp-uk.jpg": "631ee9d11d29c6dc1e4f53c498451c8f9308a58acc15fdaf300034f30f4dac62",
+    "assets/photography-v3/upgrades-service/julius-detail.jpg": "5f59bbbdddff8dd6c386fbaffe23ae509d052cd2c890cec62e6517dc0ec16fee",
+    "assets/photography-v4/aman-new-york-window-edited.webp": "d27d662347a029e0895f4606e901ae961e8349c3ed18da0c35b254fe3e12b91a",
+    "assets/photography/family-atelier.jpg": "03faeebfcdebd990b8cc800c6e11842a9f7ff26df271f0e156177165f2682fe3",
+    "assets/photography/family-table.jpg": "beb49b0462db20af4e59dfd7545f22b94cb363fb2d1abe45dd166f2a69b919e6",
+    "assets/private-palaces-logo-green.svg": "c2c501ab8d5f182352264657ab0912ea0682360431c0df04b9b1f75153e03db3",
+    "assets/private-palaces-logo-white.svg": "3b039997e94fa857ef0c081518a7db0bacf2bffd2176af4e87c488939f950240",
+    "build-standalone.py": "1d51cc1c21748307f23005c1581c966d83f9d3bf1de939c74fea178d0ff14565",
+    "coastal-v4.css": "03abdc9cfb3025b7cd499ea2d61466fdfbdf77d91a25550677773f429ce90f54",
+    "coastal-v4.js": "864e20344ee5d52575a991dd9fa1c74bd2e39b26a8f26d6f77e298a45db4f960",
+    "data/platform-data.json": "3df0806891f5139629afc1a004ef0608275a0f65f69008acfbfb3915df499cb7",
+    "demo-request.js": "fd85d2d10e450f639f24540876bcfcdbb972e596fbd01d71ee167c1c07b15a6d",
+    "design-film.js": "7e59ac273b669e149f7adf6cccb04a4ae9712232f2621c31d5af54fe6cb31e9c",
+    "guide.html": "e447c175e80ad620d341237b2fc6bd08c518487366ec387953866e30c9930882",
+    "index.html": "922daad2949076e0d60bff75b4ec0bcef17a48516afb155d798a0f6d878e20f6",
+    "map-details.css": "a18a045c4c64ea2a5abe1aee68ca6a0696de860c874d765b12a73226472a1345",
+    "map-details.js": "a462f078855d76e02e1c398d6451fd1f369711f2165e975ba4130de68ae6a2b5",
+    "modules/clipper-v11.mjs": "907fcaff4d60bb26668d668b58142cfb10608bb3727999340c23f65d38c7efb6",
+    "modules/geometry-v7.mjs": "8604bdc66616325697b6278bc3890a230ad22f99bed610f02d9d8ecb8b4082ae",
+    "modules/handbook-catalog.mjs": "c309775b822d05bbbaf4166a9f109c0a68da863d920eec1d756726bb6df3deb5",
+    "modules/land-planner-v11.mjs": "6871fa1b6b120dfccf5b604f87f0bdcebd8796d9d2a481e175a01cf54f1978b0",
+    "modules/land-planner-v12.mjs": "58c1da5abe707d10229ce513159b55f5ae750afa46ed76733391a231c2a4cd1d",
+    "modules/land-planner-v13.mjs": "2ae81aceeb53c65c5528cbdb2d9602721b674de7af8f5f2b29a60e5ec3a41e5a",
+    "modules/land-planner-v15.mjs": "691477c65c5b1eb0ec5d491b8a162a032bf8db4164ab6e4d4e89b95f73ffcd6a",
+    "modules/land-planner-v16.mjs": "dced96250ed9b93164a58669331af50a37a449bba475d9a8f6dc97beb783756d",
+    "modules/land-planner-v18.mjs": "6bca3371acba7d8c1d020ecc86115327b1c2c017cd75339d0b2f59465b55e73d",
+    "modules/land-units-v15.mjs": "42b21618879580ac468447a6a78f7e6ed02b79b785a8daeda4eb30f1ca263e25",
+    "modules/palace-icons-v9.mjs": "82eaa289b789ba89c4040aebecf4068d0e9a2f988108ce45556dd4de6c9ef903",
+    "modules/parcel-concept-v8.mjs": "96ced303c42b35e619b6efd2a0805740b506525ffe7d64e92bc6c5269ad7f9d7",
+    "modules/planning-scene-v16.mjs": "c431973dc23401276fe822d7c3ebc1ceb15b82616a9dd36ea24f532d7f3901d0",
+    "original-assets/assets/handbook/marina-specifications-interactive.pdf": "49b9f63b8c089e232f6669783202c585d805dbd95495ccd352f962ff8f83cb32",
+    "original-assets/assets/ibm-plex-arabic-bold.woff2": "be162f2b624ebbf3bb1c886d1f9b31622322134d0cfed64649245fb1ef79fd57",
+    "original-assets/assets/ibm-plex-arabic-light.woff2": "e5fab2e4cf6faf4bacdffbd7f6134623554d48b5d6c2c6c0fa6c1cbe90a49298",
+    "original-assets/assets/ibm-plex-arabic-regular.woff2": "28ba334c76f79bb533ad6c4ccff38fd56f8d3b1cab3157809e44d2433b99e423",
+    "original-assets/assets/ibm-plex-arabic-semibold.woff2": "7360078602291c2ed4512e70dc1218ec976e4f56ba61e1313881b3c82dd6ba6f",
+    "original-assets/assets/masterplan-neutral-v13.svg": "dbb311a09f6f977caa4e96c4d8c590b2b00e8ebb4ed449a71067ebc447c105c4",
+    "original-assets/assets/plan-A-site.webp": "1fe52678b07f027151d73dc14ccbdc1d91d6d21bae4dc40404e825cb024a9429",
+    "original-assets/assets/plan-B-first.webp": "264c54ac29dd86596f46d9b57be46615598df474501af25eccfbd0e1246f8b0c",
+    "original-assets/assets/plan-B-ground.webp": "a0241e18fc24535edea333a0f646bd41951d2002fe490b35ed9e595311810c24",
+    "original-assets/assets/plan-B-second.webp": "4d78a7c5d85f2e89926a82b7b6e46216e0ecef3a88b0c8719b5e55caabd56144",
+    "original-assets/assets/plan-B-site.webp": "46aca15a986d3941dc90c267f1166c4d34b7fd6cbd9833f6f30af27d30cce745",
+    "original-assets/assets/plan-C-first.webp": "b30a92c14eaf579287f16f57e186f4e5c099d480a09f90398fc71f347d47a45d",
+    "original-assets/assets/plan-C-ground.webp": "8cab45358cac07ea348bffcc1c450c8f4a03bc2196e345448b7fb881150151d5",
+    "original-assets/assets/plan-C-second.webp": "9c014cce729e235f66b3b0e4382870234978f5c93cf6bc4a8f6ee2843e89727a",
+    "original-assets/assets/plan-C-site.webp": "cc9592ef7fe95b3b21901788882ae9b509b8dd9b6eb5951950c7c9a09e4f8bb7",
+    "original-assets/assets/plan-D-first.webp": "5d6a5807ab5cf87f3a710d04769816b649a06f19a35d32663d97a6ac263ea3c1",
+    "original-assets/assets/plan-D-ground.webp": "4a9a8e89a774df85f5f7d6b2b0888a6777adcf60011ffbde976705130ab1ac2f",
+    "original-assets/assets/plan-D-second.webp": "fd0f8f3b51aeabaa7cf1fe36508dc466405257452181d37f08315ea66549e06e",
+    "original-assets/assets/plan-D-site.webp": "6bbc94e492122fe1f9803aaa673c02497d3ab405430ac912af40ef5ee2b6c70d",
+    "original-assets/assets/plans-ab-verified/a-first.webp": "bad8f8f56ef8f60e39f8d44feb6a1b641cb3816527d6c389dfdbda869b35fc7e",
+    "original-assets/assets/plans-ab-verified/a-ground.webp": "6287f210db4a34902512204c56ba4a24e6a5137c0caeb71d411b20afd4be394f",
+    "original-assets/assets/plans-ab-verified/a-roof.webp": "8f9fc11ef64f35de033f987353449ab4e14f07e4883e5206df960644454924c9",
+    "original-assets/assets/plans-ab-verified/b-first.webp": "3badd394e5cd983926bd11fd5ae29bff80cb051950e399c2ed81e45d618345ca",
+    "original-assets/assets/plans-ab-verified/b-ground.webp": "fbe684f463518f3f67360c2ff0ad99b7fed368c6c5d13d9a6a8c488352470a54",
+    "original-assets/assets/plans-ab-verified/b-roof.webp": "342468711ecbc84c0de666108051928747c7d1a4fbd8c321f4cb6eb25e23b35b",
+    "original-assets/assets/plans-c-monochrome-v14/c-first.png": "c2fafa7a5a87328117457fa51d6c8426b2f2125bb827dc916e6064fefe5174b4",
+    "original-assets/assets/plans-c-monochrome-v14/c-ground.png": "3356ad43456eab4ee0fa71a869dd57dc9dc6ede43ad60eec666a72026e217343",
+    "original-assets/assets/plans-c-monochrome-v14/c-roof.png": "a0c6df10d7ade47301f8559ea495c6ee35d5076d544f1772ed2da65a22949c1d",
+    "original-assets/assets/plans-new-v15/na-first-registered.svg": "d805f628a9269a5d38301bca0ab4e41b2cf7e69c7ac5b8a24df518b91baa4eff",
+    "original-assets/assets/plans-new-v15/na-first.png": "e804e02db1d5535347bd3e899c1477ac2d61dd12fa0d309cb670529c25c198a8",
+    "original-assets/assets/plans-new-v15/na-ground-registered.svg": "7fa6cfdc4394f8de22ee432e20ffcc4c0032cd789cc09a5cc163fe50b8d90561",
+    "original-assets/assets/plans-new-v15/na-ground.png": "e5d141a253e4745984605ab5c04dc464aeb19df6b4987b13cb70e1f44cead696",
+    "original-assets/assets/plans-new-v15/na-roof-registered.svg": "f077053b64b1be1a51e486a6b446c1362a77ccdc0fb1d2b4d44215a8b2a4feaa",
+    "original-assets/assets/plans-new-v15/na-roof.png": "fd5d82b0caa91fb7f15dc2da4ee3aa42ed1551861a02804af93da888fa96b0d6",
+    "original-assets/assets/plans-new-v15/na-site-registered.svg": "d92e9192896e289b7b41d1ca6e0e65a8090f8d80932ace8a0a2d50ffe745c2dc",
+    "original-assets/assets/plans-new-v15/na-site.png": "b189ef5d520a1775e71b302aa774be0837b768dbd9b116838a08bf6de9083e09",
+    "original-assets/assets/plans-new-v15/nb-first-registered.svg": "9e31c4788624049bc02c2ac1a8ffb3b4a25b0ca81d194ecf27fadf7af995d1cc",
+    "original-assets/assets/plans-new-v15/nb-first.png": "9a09e7e26228a88127ed2979fb1ea8a6b9b5f52d92470d1b6250b38f5b4a3508",
+    "original-assets/assets/plans-new-v15/nb-ground-registered.svg": "096661054a8d448081113e14c50b37d44ec1b3d21cdd587f5ef078640f879024",
+    "original-assets/assets/plans-new-v15/nb-ground.png": "a250eddb663f0a6fff1be74f7349ff8002b898e7de1d388cdac5ec16129ce42a",
+    "original-assets/assets/plans-new-v15/nb-roof-registered.svg": "7297a15e5bfdfb12c0df41d929af0c975c5b1c7e43ef69889c1eff2e521c482e",
+    "original-assets/assets/plans-new-v15/nb-roof.png": "bd2d91cbe66f46f088c142be6620975d237aa51833cc86061065ba20cbe77351",
+    "original-assets/assets/plans-new-v15/nb-site-registered.svg": "ba4245764c4bc19cb83a80357b0aced02662255de715a7ca00e4135617305cba",
+    "original-assets/assets/plans-new-v15/nb-site.png": "ca5ccbb29dbd78b1265d8030301b464f0ca89aff0ad0a1f4f8fce0f360d3e34d",
+    "original-assets/assets/plans-new-v15/nc-first-registered.svg": "6b281ebe80b602f2d0cce9e20e9e9ec024d78adaf4d79be44a177da782f49530",
+    "original-assets/assets/plans-new-v15/nc-first.png": "9046818e36a96f068616efb2266af1c07f300e5ac8098d94476decd7a92f7234",
+    "original-assets/assets/plans-new-v15/nc-ground-registered.svg": "28494dc79a283cb0f3ece170b905ec55a31f33df3f4a2509dab2a1c77fbdc966",
+    "original-assets/assets/plans-new-v15/nc-ground.png": "4bcfe79329d7927716c17ba05896d5b65a5c53e379215f6fdd33805d89f4318c",
+    "original-assets/assets/plans-new-v15/nc-roof-registered.svg": "0ead9a3c066c1eafc9025a416af3695a5f4d27ea77260deed732e762b6186bb8",
+    "original-assets/assets/plans-new-v15/nc-roof.png": "7505e0b756062fe41095c646707f163e3e6d4560b0a669d9aa4d8e290515f02c",
+    "original-assets/assets/plans-new-v15/nc-site-registered.svg": "8982eb4d703ed6030e07dc20a12e67c577cf9aaac0c9c52c6af0a7dc0ec8d74e",
+    "original-assets/assets/plans-new-v15/nc-site.png": "866b75e3013005692e89ec9d0cf749b8ce55adab4412e5b1600aac9bb96a6c5a",
+    "original-assets/assets/survey-brochure.pdf": "f8f83957693bd3980203c0b7bcdfc3acb532de2a787a549787032d31ae6e5d5b",
+    "partner-branding.css": "78c51cccc630ef00ba1b404cd721edb3dab9b50e658136c3fb31fccd0c8b314a",
+    "planner-adapter.js": "63203f89e61c849df08944771717f633e07ef7b1fff6cb2860c967642237173f",
+    "platform-gateway.html": "40d15616067d39abca9f0c6fb37e30e5b12ae14f85f3be597c04a47a82791a63",
+    "policy.js": "d99e6163ca019dda3363264288f51272779a993bb7da248c1267c9542fd0c467",
+    "quantity-calculator.js": "a0495fc369f816397516b692a0a6e5b518f1f24113dc93f43f2f42f3c155a027",
+    "royal-icons.js": "b7fb2e5ccda3c88c0795558aa04fefa2c482f2b00e94194d1871481e0e603363",
+    "source-data.json": "6973ba7e43ed8cb42a5d7e7a88e4e4a49652bca44774df688440c2a4b1d02c91",
+    "style.css": "099bd8dd7426de8ceb9f3166473c38b800dea1ef1caea9e265b2e7c29bcbb0e8",
+    "summary-book.css": "15eb0c4cf9527becfc645a2fcadc97c4350750af5be03aec8ec10e346c7d8fde",
+    "summary-book.js": "701743eccd9c4f7d39f8e1ea62e464587d93811e409da79d35c535ec3903d680",
+    "v2-experience.css": "9dccb6b40d52e6ad999d0679a198f4d3474699162ae3402aa71cb64667cce430",
+    "v3-experience.css": "78070c8ef1a21eb83e1ce29e203babb98787238e4e3259c7937308f640612108",
+    "v4-experience.css": "512e183fbf6e77f13bcf5ef257a7edc87c654eae4902f76c730f474925551b52",
+    "v4-experience.js": "5f5f3bf3222f9b0407b3b5ca47d35d0eeae0383a39dc670e04b29b3004b7f72f",
+    "v4-summary.css": "3ffa4413cad780a06a6a14e15b6651110c5ddb999eaecb355d0b13a2f7348809"
+  },
+  "moduleAliasResolutions": [],
+  "staleOutputFiles": [],
+  "guarantees": {
+    "sourceModified": false,
+    "guidePreservedExactly": true,
+    "nonSvgAssetBytesPreserved": true,
+    "standaloneFlagSet": false,
+    "generatedPhotoAssetsAdded": false
+  },
+  "validationLimit": "Static packaging checks. Runtime, interaction and browser rendering are verified separately."
+}
